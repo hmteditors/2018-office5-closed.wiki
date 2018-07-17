@@ -1,0 +1,3 @@
+* A note on a scholion marker in the [Upsilon 1.1, page 128v](http://www.homermultitext.org/ict2/?urn=urn:cite2:hmt:e3bifolio.v1:E3_128v_129r), and [Venetus B, page 133v](http://www.homermultitext.org/ict2/?urn=urn:cite2:hmt:vbbifolio.v1:vb_133v_134r), manuscripts
+
+In the Upsilon 1.1 manuscript, the γ scholion...

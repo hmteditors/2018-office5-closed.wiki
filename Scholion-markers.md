@@ -1,3 +1,8 @@
 # A note on a scholion marker in the [Upsilon, page 128v](http://www.homermultitext.org/ict2/?urn=urn:cite2:hmt:e3bifolio.v1:E3_128v_129r), and [Venetus B, page 133v](http://www.homermultitext.org/ict2/?urn=urn:cite2:hmt:vbbifolio.v1:vb_133v_134r), manuscripts
 
-In the Upsilon manuscript, the γ scholion...
+In the Upsilon manuscript, the γ scholion marker is placed over πεπίθοιθ' and the content of the scholion seems to correspond well with that placement. However, in Venetus B, the ![scholion](http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/deepzoom/hmt/vbbifolio/v1/vb_133v_134r.tif&RGN=0.3382,0.4049,0.07719,0.02610&wID=5000&CVT=JPEG) marker seems rather to be placed over the preceding word, ἀνὴρ, but there is no difference in the scholion.
+
+Several possibilities exist, some of which are:
+* The marker should be placed over πεπίθοιθ' and the scribe of Venetus B has made an error. This is strengthened by the fact that the marker appears above the end of ἀνὴρ (and thus, near the beginning of πεπίθοιθ') while markers usually appear at the beginning of their governed word.
+* The marker should be placed over πεπίθοιθ' and the scribe of Venetus B has purposefully placed it over ἀνὴρ (albeit at a somewhat peculiar position if we accept that markers should appear above the beginning of the word) to bring out a difference nuance of the comment (i.e. reading it with ἀνὴρ in mind rather than πεπίθοιθ').
+* The marker should be placed over ἀνὴρ and the scribe of the Upsilon manuscript has either placed it mistakenly or purposefully over πεπίθοιθ'.

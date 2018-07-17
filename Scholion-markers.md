@@ -6,3 +6,4 @@ Several possibilities exist, some of which are:
 * The marker should be placed over πεπίθοιθ' and the scribe of Venetus B has made an error. This is strengthened by the fact that the marker appears above the end of ἀνὴρ (and thus, near the beginning of πεπίθοιθ') while markers usually appear at the beginning of their governed word.
 * The marker should be placed over πεπίθοιθ' and the scribe of Venetus B has purposefully placed it over ἀνὴρ (albeit at a somewhat peculiar position if we accept that markers should appear above the beginning of the word) to bring out a difference nuance of the comment (i.e. reading it with ἀνὴρ in mind rather than πεπίθοιθ').
 * The marker should be placed over ἀνὴρ and the scribe of the Upsilon manuscript has either placed it mistakenly or purposefully over πεπίθοιθ'.
+* Both scribes have purposefully placed the marker at some ambiguous position such that it could apply to both words, either individually or collectively.

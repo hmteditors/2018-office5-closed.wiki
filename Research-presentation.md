@@ -1,4 +1,21 @@
 ## Office 5: Where the Scribe Marks the Lemma
+---
+**Initial question: how should we index this scholion marker?**
 
-Initial question: how should we index this scholion marker?
-![γ scholion](urn:cite2:hmt:vbbifolio.v1:vb_133v_134r@0.3359,0.4052,0.07996,0.02640)
+
+*Venetus B, in line 10.204*
+
+![Image](http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/deepzoom/hmt/vbbifolio/v1/vb_133v_134r.tif&RGN=0.3359,0.4052,0.07996,0.02640&wID=250&CVT=JPEG)  ..  
+
+*Upsilon 1.1, in line 10.204*
+
+![Image](http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/deepzoom/hmt/e3bifolio/v1/E3_128v_129r.tif&RGN=0.3413,0.3965,0.06929,0.01982&wID=250&CVT=JPEG "venetus b")
+
+...
+
+Does this **γ'** "belong" to `ἀνὴρ` or `πεπίθοιθ'`?
+
+Initial possibilities:
+* the scribe is sloppy, *but* the lemma is `ἀνὴρ` - marker in final position is unconventional
+* the scribe follows convention; the lemma is `ἀνὴρ` - marker final position is conventional
+* the scribe is sloppy, *but* the lemma is `πεπίθοιθ'` - across manuscripts, same scholion = same lemma

@@ -16,7 +16,5 @@ Does this **γ'** "belong" to `ἀνὴρ` or `πεπίθοιθ'`?
 * the scribe is sloppy, *but* the lemma is `πεπίθοιθ'` - across manuscripts, same scholion = same lemma
 
 **Context:** Nestor's address
-| A | B | C |
-| --- | --- | --- |
-| where's | the | beef |
-| did | my | best|
+![Image]
+(http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/deepzoom/hmt/vbbifolio/v1/vb_133v_134r.tif&RGN=0.2334,0.4049,0.2165,0.06677&wID=5000&CVT=JPEG)

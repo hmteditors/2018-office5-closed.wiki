@@ -4,11 +4,7 @@
 
 
 
-![Image](http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/deepzoom/hmt/vbbifolio/v1/vb_133v_134r.tif&RGN=0.3359,0.4052,0.07996,0.02640&wID=250&CVT=JPEG "Venetus B, line 10.204")  ..  
-
-**
-
-![Image](http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/deepzoom/hmt/e3bifolio/v1/E3_128v_129r.tif&RGN=0.3413,0.3965,0.06929,0.01982&wID=250&CVT=JPEG "Upsilon 1.1, line 10.204")
+![Image](http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/deepzoom/hmt/vbbifolio/v1/vb_133v_134r.tif&RGN=0.3359,0.4052,0.07996,0.02640&wID=250&CVT=JPEG "Venetus B, line 10.204") ![Image](http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/deepzoom/hmt/e3bifolio/v1/E3_128v_129r.tif&RGN=0.3413,0.3965,0.06929,0.01982&wID=250&CVT=JPEG "Upsilon 1.1, line 10.204")
 
 ...
 

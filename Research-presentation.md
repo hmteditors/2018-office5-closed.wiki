@@ -57,7 +57,7 @@ to go, if he might seize one of the enemies straying [between the camps]-
 
 ![](http://www.homermultitext.org/ict2/?urn=urn:cite2:hmt:e3bifolio.v1:E3_128v_129r@0.1374,0.3103,0.09802,0.1017)
 
-It is also good not to choose one person- because he would harm him, as while disregarding his safety, he would also shame the others- thus, putting the ambition to the best amongst one another-
+It is also good not to choose one person- because he would harm him, as while disregarding his safety, he would also shame the others- thus, putting the ambition to the best amongst one another- He did not criticize the meek, but he has permitted them silence without reproach- 
 
 ---
 
@@ -65,7 +65,7 @@ It is also good not to choose one person- because he would harm him, as while di
 ![](http://www.homermultitext.org/ict2/?urn=urn:cite2:hmt:e3bifolio.v1:E3_128v_129r@0.1374,0.3103,0.09802,0.1017)
 
 
-He did not criticize the meek, but he has permitted them silence without reproach- the self-choosing is also good- because he does not say `πεπίθοιθ᾽ ἐμοί` (can be convinced by me) but `εᾧ αὐτοῦ θυμῷ` (by his very own spirit) and `τολμήεντι` (daring)- so that it all encapsulates the proposed deed.
+The self-choosing is also good- because he does not say `πεπίθοιθ᾽ ἐμοί` (can be convinced by me) but `εᾧ αὐτοῦ θυμῷ` (by his very own spirit) and `τολμήεντι` (daring)- so that it all encapsulates the proposed deed.
 
 
 ---

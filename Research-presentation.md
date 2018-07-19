@@ -27,3 +27,21 @@ Does this **γ'** "belong" to `ἀνὴρ` or `πεπίθοιθ'`?
 
 Scholion **γ'**
 
+`ἐξ αὐτοῦ τοῦ πράγματος ἄρχεται- οὐκ ἔδει γᾶρ προοιμίων ἀλλ᾽ ὀξυβουλίας 
+ἐν τῷ τοιούτῳ καιρῷ- ὑποθετικῶς δὲ ἄρχεται οὐ προστακτικῶς- εὖ δὲ καὶ τὸ 
+μὴ ἕνα έκλέξασθαι- ἐλύπει γὰρ αὐτον ὡς καταφρονῶν τῆς αὐτοῦ σωτηρίας καὶ 
+τοὺς λοιποὺς ηἴσχυνε- φιλοτιμίαν οὖν τοῖς ἀρίστοις ἐις ἀλλήλους ἐμβαλὼν. 
+τοὺς ἀτόλμους οὐκ ἤλεγξεν. ἀλλ᾽ ἡσυχίαν αὐτοῖς ἀνεπίφθονον δέδωκεν- εὖ δὲ 
+καὶ τὸ αὐθαίρετον- οὐ γὰρ ἐμοί φησί πεπίθοιθ᾽ ἀλλ᾽ εᾧ αὐτοῦ θυμῷ καὶ 
+τολμήεντι- ὅ ἐστι περὶεκτικὸν τῆς προκειμένης πράξεως`
+
+Ηe begins from the case itself- because he did not need introductions but 
+quickness of counsel at such a time- hypothetically he does not begin in a 
+commanding way- it is also good not to choose one person- because he would 
+harm him, as while disregarding his safety, he would also shame the others- 
+thus, putting the ambition to the best amongst one another- He did not 
+criticize the meek, but he has permitted them silence without reproach- 
+the self-choosing is also good- because he does not say `πεπίθοιθ᾽ εμοι` 
+(can be convinced by me) but `εᾧ αὐτοῦ θυμῷ` (by his very own spirit) and 
+`τολμήεντι` (daring)- so that it all encapsulates the proposed deed. 
+

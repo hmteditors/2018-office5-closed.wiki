@@ -11,7 +11,9 @@ Does this **γ'** "belong" to `ἀνὴρ` or `πεπίθοιθ'`?
 * the scribe follows convention; the lemma is `ἀνὴρ` - marker in final position is conventional
 * the scribe is sloppy, *but* the lemma is `πεπίθοιθ'` - across manuscripts, same scholion = same lemma
 
-**Context:** Nestor's address
+**Context:** 
+
+Nestor's address
 
 `ὦ φίλοι· οὐκ ἂν δή τις ἀνὴρ πεπίθοιθ᾽ ἑῶ αὐτοῦ` 
 

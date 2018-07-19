@@ -27,11 +27,7 @@ Does this **γ'** "belong" to `ἀνὴρ` or `πεπίθοιθ'`?
 
 *Iliad* 10.204-10.206
 
-`ὦ φίλοι· οὐκ ἂν δή τις ἀνὴρ πεπίθοιθ᾽ ἑῶ αὐτοῦ`
-
-`θυμῷ τολμήεντι μετὰ Τρῶας μεγαθύμους`
-
-`ἐλθεῖν, εἴ τινά που δηΐων ἕλοι ἐσχατόωντα-`
+![Image](http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/deepzoom/hmt/e3bifolio/v1/E3_128v_129r.tif&RGN=0.2472,0.3970,0.2046,0.05432&wID=5000&CVT=JPEG)
 
 > O friends, would not some man be persuaded by his very own
 daring spirit, among the greathearted Trojans

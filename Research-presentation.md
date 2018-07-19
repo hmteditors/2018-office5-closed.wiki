@@ -64,7 +64,7 @@ What choices does the scribe make when marking a lemma?
 highlighting prefix
 
 3. analogous examples to first case
-
+![Image] (http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/deepzoom/hmt/e3bifolio/v1/E3_127v_128r.tif&RGN=0.3108,0.4376,0.04750,0.02508&wID=250&CVT=JPEG "Upsilon 1.1, 10.158")
 
 
 

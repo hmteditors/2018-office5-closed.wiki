@@ -61,5 +61,5 @@ avoid accents and breathings
 
 
 
-**Parting thoughts:**
+**Final thoughts:**
 

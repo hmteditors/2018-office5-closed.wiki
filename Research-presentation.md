@@ -44,3 +44,4 @@ Scholion **γ'**
 
 What choices does the scribe make when marking a lemma?
 
+

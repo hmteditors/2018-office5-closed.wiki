@@ -45,10 +45,12 @@ Scholion **γ'**
 
 What choices does the scribe make when marking a lemma?
 
-
 We looked for:
 * where the scholion marker "generally" falls
 * possible reasoning for an extremely positioned marker
-* analogous examples to our *contentious* first case
+* analogous examples to our contentious first case
 
+**Exempla**
+
+**Parting thoughts:**
 

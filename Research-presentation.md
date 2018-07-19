@@ -97,6 +97,7 @@ What choices does the scribe make when marking a lemma?
 Possibly meaningful:
 
 ![Image](http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/deepzoom/hmt/e3bifolio/v1/E3_129v_130r.tif&RGN=0.3065,0.4404,0.03252,0.02245&wID=250&CVT=JPEG "Upsilon 1.1, 129v")
+![Image](http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/deepzoom/hmt/vbbifolio/v1/vb_134v_135r.tif&RGN=0.2378,0.3185,0.05637,0.02168&wID=5000&CVT=JPEG "Venetus B, 134v")
 
 ---
 

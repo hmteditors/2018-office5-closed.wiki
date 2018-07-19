@@ -1,51 +1,96 @@
-## Office 5: Where the Scribe Marks the Lemma
+## Where the Scribe Marks the Lemma
+
 ---
+
 **Initial question:** how should we index this scholion marker?
 
 ![Image](http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/deepzoom/hmt/vbbifolio/v1/vb_133v_134r.tif&RGN=0.3359,0.4052,0.07996,0.02640&wID=250&CVT=JPEG "Venetus B, line 10.204") ![Image](http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/deepzoom/hmt/e3bifolio/v1/E3_128v_129r.tif&RGN=0.3413,0.3965,0.06929,0.01982&wID=250&CVT=JPEG "Upsilon 1.1, line 10.204")
 
 Does this **γ'** "belong" to `ἀνὴρ` or `πεπίθοιθ'`?
-   
+
+
+---
+
+
 **Initial possibilities:**
-* the scribe is sloppy, *but* the lemma is `ἀνὴρ` - marker in final position is unconventional
-* the scribe follows convention; the lemma is `ἀνὴρ` - marker in final position is conventional
-* the scribe is sloppy, *but* the lemma is `πεπίθοιθ'` - across manuscripts, same scholion = same lemma
 
-**Context:** 
+![Image](http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/deepzoom/hmt/vbbifolio/v1/vb_133v_134r.tif&RGN=0.3359,0.4052,0.07996,0.02640&wID=250&CVT=JPEG "Venetus B, line 10.204") ![Image](http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/deepzoom/hmt/e3bifolio/v1/E3_128v_129r.tif&RGN=0.3413,0.3965,0.06929,0.01982&wID=250&CVT=JPEG "Upsilon 1.1, line 10.204")
 
-Nestor's address
+*  sloppy, *but* the lemma is `ἀνὴρ`
+* the scribe follows convention; the lemma is `ἀνὴρ`
+* the scribe is sloppy, *but* the lemma is `πεπίθοιθ'`
 
-`ὦ φίλοι· οὐκ ἂν δή τις ἀνὴρ πεπίθοιθ᾽ ἑῶ αὐτοῦ` 
+
+---
+
+**Context:**  Nestor's address
+
+*Iliad* 10.204-10.206
+
+`ὦ φίλοι· οὐκ ἂν δή τις ἀνὴρ πεπίθοιθ᾽ ἑῶ αὐτοῦ`
 
 `θυμῷ τολμήεντι μετὰ Τρῶας μεγαθύμους`
 
 `ἐλθεῖν, εἴ τινά που δηΐων ἕλοι ἐσχατόωντα-`
 
 > O friends, would not some man be persuaded by his very own
+daring spirit, among the greathearted Trojans
+to go, if he might seize one of the enemies straying [between the camps]-
 
-> daring spirit, among the greathearted Trojans 
 
-> to go, if he might seize one of the enemies straying [between the camps]-
+---
 
-Scholion **γ'**
+[Scholion **γ'**](http://www.homermultitext.org/ict2/?urn=urn:cite2:hmt:e3bifolio.v1:E3_128v_129r@0.1305,0.2361,0.1111,0.2938)
 
-`ἐξ αὐτοῦ τοῦ πράγματος ἄρχεται- οὐκ ἔδει γᾶρ προοιμίων ἀλλ᾽ ὀξυβουλίας 
-ἐν τῷ τοιούτῳ καιρῷ- ὑποθετικῶς δὲ ἄρχεται οὐ προστακτικῶς- εὖ δὲ καὶ τὸ 
-μὴ ἕνα έκλέξασθαι- ἐλύπει γὰρ αὐτον ὡς καταφρονῶν τῆς αὐτοῦ σωτηρίας καὶ 
-τοὺς λοιποὺς ηἴσχυνε- φιλοτιμίαν οὖν τοῖς ἀρίστοις ἐις ἀλλήλους ἐμβαλὼν. 
-τοὺς ἀτόλμους οὐκ ἤλεγξεν. ἀλλ᾽ ἡσυχίαν αὐτοῖς ἀνεπίφθονον δέδωκεν- εὖ δὲ 
-καὶ τὸ αὐθαίρετον- οὐ γὰρ ἐμοί φησί πεπίθοιθ᾽ ἀλλ᾽ εᾧ αὐτοῦ θυμῷ καὶ 
-τολμήεντι- ὅ ἐστι περὶεκτικὸν τῆς προκειμένης πράξεως`
+ἐξ αὐτοῦ τοῦ πράγματος ἄρχεται- οὐκ ἔδει γᾶρ προοιμίων ἀλλ᾽ ὀξυβουλίας ἐν τῷ τοιούτῳ καιρῷ- ὑποθετικῶς δὲ ἄρχεται οὐ προστακτικῶς- εὖ δὲ καὶ τὸ μὴ ἕνα έκλέξασθαι- ἐλύπει γὰρ αὐτον ὡς καταφρονῶν τῆς αὐτοῦ σωτηρίας καὶ τοὺς λοιποὺς ηἴσχυνε- φιλοτιμίαν οὖν τοῖς ἀρίστοις ἐις ἀλλήλους ἐμβαλὼν. τοὺς ἀτόλμους οὐκ ἤλεγξεν. ἀλλ᾽ ἡσυχίαν αὐτοῖς ἀνεπίφθονον δέδωκεν- εὖ δὲ
+καὶ τὸ αὐθαίρετον- οὐ γὰρ ἐμοί φησί πεπίθοιθ᾽ ἀλλ᾽ εᾧ αὐτοῦ θυμῷ καὶ τολμήεντι- ὅ ἐστι περὶεκτικὸν τῆς προκειμένης πράξεως
 
-> Ηe begins from the case itself- because he did not need introductions but quickness of counsel at such a time- hypothetically he does not begin in a commanding way- it is also good not to choose one person- because he would harm him, as while disregarding his safety, he would also shame the others- thus, putting the ambition to the best amongst one another- He did not criticize the meek, but he has permitted them silence without reproach- the self-choosing is also good- because he does not say `πεπίθοιθ᾽ ἐμοί` (can be convinced by me) but `εᾧ αὐτοῦ θυμῷ` (by his very own spirit) and `τολμήεντι` (daring)- so that it all encapsulates the proposed deed. 
+---
+
+
+![](http://www.homermultitext.org/ict2/?urn=urn:cite2:hmt:e3bifolio.v1:E3_128v_129r@0.1295,0.2384,0.1050,0.08814)
+
+
+Ηe begins from the case itself- because he did not need introductions but quickness of counsel at such a time- hypothetically he does not begin in a commanding way-
+
+---
+
+![](http://www.homermultitext.org/ict2/?urn=urn:cite2:hmt:e3bifolio.v1:E3_128v_129r@0.1374,0.3103,0.09802,0.1017)
+
+It is also good not to choose one person- because he would harm him, as while disregarding his safety, he would also shame the others- thus, putting the ambition to the best amongst one another-
+
+---
+
+
+![](http://www.homermultitext.org/ict2/?urn=urn:cite2:hmt:e3bifolio.v1:E3_128v_129r@0.1374,0.3103,0.09802,0.1017)
+
+
+He did not criticize the meek, but he has permitted them silence without reproach- the self-choosing is also good- because he does not say `πεπίθοιθ᾽ ἐμοί` (can be convinced by me) but `εᾧ αὐτοῦ θυμῷ` (by his very own spirit) and `τολμήεντι` (daring)- so that it all encapsulates the proposed deed.
+
+
+---
+
+![](http://www.homermultitext.org/ict2/?urn=urn:cite2:hmt:e3bifolio.v1:E3_128v_129r@0.1361,0.4457,0.09368,0.09160)
+
+
+---
+
 
 **New possibility:**
+
 * the scribe makes the marker ambiguous on purpose - one-word lemma not necessarily most precise
+
+---
 
 
 What choices does the scribe make when marking a lemma?
 
+
+---
+
+
 **Across folios:**
+
 1. "general" position of scholion marker
 
 ![Image](http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/deepzoom/hmt/e3bifolio/v1/E3_128v_129r.tif&RGN=0.3758,0.3115,0.04961,0.02065&wID=250&CVT=JPEG "Upsilon 1.1, 10.199")
@@ -59,15 +104,34 @@ What choices does the scribe make when marking a lemma?
 
 **ταυ* and *πι* attractive surfaces*
 
+
+---
+
+
 2. extreme cases - possible reasons
 
 highlighting prefix
+
+---
+
 
 3. analogous examples to first case
 
 ![Image](http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/deepzoom/hmt/e3bifolio/v1/E3_127v_128r.tif&RGN=0.3108,0.4376,0.04750,0.02508&wID=250&CVT=JPEG "Upsilon 1.1, 10.158")
 
+---
 
+Venetus A !!!!
+
+
+-  lemma and topic of scholion
+-  refers to *Odyssey*
+
+
+---
 
 **Final thoughts:**
 
+tendencies, not absolute laws
+
+(One note... cite a range)

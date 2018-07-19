@@ -43,4 +43,5 @@ Scholion **γ'**
 * the scribe makes the marker ambiguous on purpose - delimited lemma not necessarily most precise
 
 **New question:** 
-Can we analyze the scribe's choices when marking scholia down to the marker's position over the lemma?
+Can we analyze the scribe's choices when marking scholia, down to the marker's position over the lemma?
+

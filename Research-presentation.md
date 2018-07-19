@@ -43,14 +43,14 @@ to go, if he might seize one of the enemies straying [between the camps]-
 
 ---
 
-
+*Iliad* 10.204-10.206
 ![Image](http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/deepzoom/hmt/e3bifolio/v1/E3_128v_129r.tif&RGN=0.2472,0.3970,0.2046,0.05432&wID=5000&CVT=JPEG)
 
 
 Ηe begins from the case itself- because he did not need introductions but quickness of counsel at such a time- hypothetically he does not begin in a commanding way-
 
 ---
-
+*Iliad* 10.204-10.206
 ![Image](http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/deepzoom/hmt/e3bifolio/v1/E3_128v_129r.tif&RGN=0.2472,0.3970,0.2046,0.05432&wID=5000&CVT=JPEG)
 
 
@@ -58,7 +58,7 @@ It is also good not to choose one person- because he would harm him, as while di
 
 ---
 
-
+*Iliad* 10.204-10.206
 ![Image](http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/deepzoom/hmt/e3bifolio/v1/E3_128v_129r.tif&RGN=0.2472,0.3970,0.2046,0.05432&wID=5000&CVT=JPEG)
 
 

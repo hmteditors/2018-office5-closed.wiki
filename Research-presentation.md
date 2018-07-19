@@ -40,17 +40,26 @@ Scholion **γ'**
 > Ηe begins from the case itself- because he did not need introductions but quickness of counsel at such a time- hypothetically he does not begin in a commanding way- it is also good not to choose one person- because he would harm him, as while disregarding his safety, he would also shame the others- thus, putting the ambition to the best amongst one another- He did not criticize the meek, but he has permitted them silence without reproach- the self-choosing is also good- because he does not say `πεπίθοιθ᾽ εμοι` (can be convinced by me) but `εᾧ αὐτοῦ θυμῷ` (by his very own spirit) and `τολμήεντι` (daring)- so that it all encapsulates the proposed deed. 
 
 **New possibility:**
-* the scribe makes the marker ambiguous on purpose - delimited lemma not necessarily most precise
+* the scribe makes the marker ambiguous on purpose - one-word lemma not necessarily most precise
 
 
 What choices does the scribe make when marking a lemma?
 
 **Across folios:**
-* "general" position of scholion marker
-* extreme cases - possible reasons
-* analogous examples to first case
+1. "general" position of scholion marker
 
-**Exempla**
+near front
+
+avoid accents and breathings
+
+*ταυ* and *πι* attractive surfaces
+
+2. extreme cases - possible reasons
+
+
+3. analogous examples to first case
+
+
 
 **Parting thoughts:**
 

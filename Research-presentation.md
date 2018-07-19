@@ -12,7 +12,7 @@ Does this **γ'** "belong" to `ἀνὴρ` or `πεπίθοιθ'`?
 ---
 
 
-**Initial possibilities:**
+**Possibilities:**
 
 ![Image](http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/deepzoom/hmt/e3bifolio/v1/E3_128v_129r.tif&RGN=0.3413,0.3965,0.06929,0.01982&wID=250&CVT=JPEG "Upsilon 1.1, line 10.204") ![Image](http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/deepzoom/hmt/vbbifolio/v1/vb_133v_134r.tif&RGN=0.3359,0.4052,0.07996,0.02640&wID=250&CVT=JPEG "Venetus B, line 10.204")
 
@@ -30,8 +30,8 @@ Does this **γ'** "belong" to `ἀνὴρ` or `πεπίθοιθ'`?
 [![*Iliad* 10.204-10.206](http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/deepzoom/hmt/e3bifolio/v1/E3_128v_129r.tif&RGN=0.2472,0.3970,0.2046,0.05432&wID=5000&CVT=JPEG)](http://www.homermultitext.org/ict2/?urn=urn:cite2:hmt:e3bifolio.v1:E3_128v_129r)
 
 > O friends, would not some man be persuaded by his very own
-daring spirit, among the greathearted Trojans
-to go, if he might seize one of the enemies straying [between the camps]-
+daring spirit to go among the greathearted
+Trojans, if he might seize one of the enemies straying [between the camps]
 
 
 ---
@@ -39,7 +39,7 @@ to go, if he might seize one of the enemies straying [between the camps]-
 [Scholion **γ'**](http://www.homermultitext.org/ict2/?urn=urn:cite2:hmt:e3bifolio.v1:E3_128v_129r@0.1305,0.2361,0.1111,0.2938)
 
 ἐξ αὐτοῦ τοῦ πράγματος ἄρχεται- οὐκ ἔδει γᾶρ προοιμίων ἀλλ᾽ ὀξυβουλίας ἐν τῷ τοιούτῳ καιρῷ- ὑποθετικῶς δὲ ἄρχεται οὐ προστακτικῶς- εὖ δὲ καὶ τὸ μὴ ἕνα έκλέξασθαι- ἐλύπει γὰρ αὐτον ὡς καταφρονῶν τῆς αὐτοῦ σωτηρίας καὶ τοὺς λοιποὺς ηἴσχυνε- φιλοτιμίαν οὖν τοῖς ἀρίστοις ἐις ἀλλήλους ἐμβαλὼν. τοὺς ἀτόλμους οὐκ ἤλεγξεν. ἀλλ᾽ ἡσυχίαν αὐτοῖς ἀνεπίφθονον δέδωκεν- εὖ δὲ
-καὶ τὸ αὐθαίρετον- οὐ γὰρ ἐμοί φησί πεπίθοιθ᾽ ἀλλ᾽ εᾧ αὐτοῦ θυμῷ καὶ τολμήεντι- ὅ ἐστι περὶεκτικὸν τῆς προκειμένης πράξεως
+καὶ τὸ αὐθαίρετον- οὐ γὰρ ἐμοί φησί πεπίθοιθ᾽ ἀλλ᾽ εᾧ αὐτοῦ θυμῷ καὶ τολμήεντι- ὅ ἐστι περὶεκτικὸν τῆς προκειμένης πράξεως⁑
 
 ---
 

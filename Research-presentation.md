@@ -116,7 +116,7 @@ It is likely that because of the pains after a long day he [Diomedes] did not no
 
 Venetus A !!!!
 
-![Image](http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/deepzoom/hmt/vaimg/2017a/VA129RN_0301.tif&RGN=0.5888,0.3382,0.2146,0.07220&wID=250&CVT=JPEG "Venetus A 129r, scholion on λὰξ ποδὶ κινήσας")
+![Image](http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/deepzoom/hmt/vaimg/2017a/VA129RN_0301.tif&RGN=0.5888,0.3382,0.2146,0.07220&wID=5000&CVT=JPEG "Venetus A 129r, scholion on λὰξ ποδὶ κινήσας")
 
 Because [the formula] is transposed from here into the Odyssey on the bed of Peisistratus sleeping near Menelaus, for what reason thus with his foot and not with his hand : since indeed now he reasonably in this manner wakes one sleeping on the floor.
 

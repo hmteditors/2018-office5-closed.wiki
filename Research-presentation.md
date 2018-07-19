@@ -42,6 +42,13 @@ Scholion **γ'**
 **New possibility:**
 * the scribe makes the marker ambiguous on purpose - delimited lemma not necessarily most precise
 
+
 What choices does the scribe make when marking a lemma?
+
+
+We looked for:
+* where the scholion marker "generally" falls
+* possible reasoning for an extremely positioned marker
+* analogous examples to our *contentious* first case
 
 

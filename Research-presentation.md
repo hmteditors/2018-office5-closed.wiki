@@ -100,6 +100,8 @@ Possibly meaningful:
 
 ![Image](http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/deepzoom/hmt/vbbifolio/v1/vb_134v_135r.tif&RGN=0.2378,0.3185,0.05637,0.02168&wID=250&CVT=JPEG "Venetus B, 134v")
 
+![Image](http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/deepzoom/hmt/e3bifolio/v1/E3_131v_132r.tif&RGN=0.3540,0.4412,0.06144,0.02370&wID=250&CVT=JPEG "Upsilon 1.1, 131v")
+
 ---
 
 Analogous to our first case:

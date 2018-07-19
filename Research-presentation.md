@@ -68,11 +68,6 @@ The self-choosing is also good- because he does not say `πεπίθοιθ᾽ ἐ
 
 ---
 
-![](http://www.homermultitext.org/ict2/?urn=urn:cite2:hmt:e3bifolio.v1:E3_128v_129r@0.1361,0.4457,0.09368,0.09160)
-
-
----
-
 
 **New possibility:**
 
@@ -85,13 +80,14 @@ What choices does the scribe make when marking a lemma?
 
 
 ---
-
-And so we looked...
 **Across folios:**
+
+*Exempla from Upsilon 1.1, 127v-129v, Venetus B, 132v-134v (inclus.)*
+
 
 1. "general" position of scholion marker
 
-![Image](http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/deepzoom/hmt/e3bifolio/v1/E3_128v_129r.tif&RGN=0.3758,0.3115,0.04961,0.02065&wID=250&CVT=JPEG "Upsilon 1.1, 10.199")
+![Image](http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/deepzoom/hmt/e3bifolio/v1/E3_128v_129r.tif&RGN=0.3758,0.3115,0.04961,0.02065&wID=250&CVT=JPEG "Upsilon 1.1, 10.199") ![Image] (http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/deepzoom/hmt/vbbifolio/v1/vb_133v_134r.tif&RGN=0.5610,0.4944,0.04698,0.02640&wID=250&CVT=JPEG "Venetus B, 134r")
 
 ![Image](http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/deepzoom/hmt/e3bifolio/v1/E3_128v_129r.tif&RGN=0.2470,0.4308,0.03317,0.02148&wID=250&CVT=JPEG "Upsilon 1.1, 10.206")
 

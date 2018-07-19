@@ -24,3 +24,6 @@ Does this **γ'** "belong" to `ἀνὴρ` or `πεπίθοιθ'`?
 > daring spirit, among the greathearted Trojans 
 
 > to go, if he might seize one of the enemies straying [between the camps]-
+
+Scholion **γ'**
+

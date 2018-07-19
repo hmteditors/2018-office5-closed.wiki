@@ -133,8 +133,10 @@ Venetus A !!!!
 
 Because [the formula] is transposed from here into the Odyssey on the bed of Peisistratus sleeping near Menelaus, for what reason thus with his foot and not with his hand : since indeed now he reasonably in this manner wakes one sleeping on the floor 
 
--  lemma and topic of scholion
--  refers to *Odyssey*
+*Odyssey* 15.43-45
+ἡ μὲν ἄρ᾽ ὣς εἰποῦσ᾽ ἀπέβη πρὸς μακρὸν Ὄλυμπον,
+αὐτὰρ ὁ Νεστορίδην ἐξ ἡδέος ὕπνου ἔγειρεν
+**λὰξ ποδὶ κινήσας**,  καί μιν πρὸς μῦθον ἔειπεν:
 
 
 ---

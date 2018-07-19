@@ -136,6 +136,8 @@ Because [the formula] is transposed from here into the Odyssey on the bed of Pei
 > αὐτὰρ ὁ Νεστορίδην ἐξ ἡδέος ὕπνου ἔγειρεν
 > **λὰξ ποδὶ κινήσας**,  καί μιν πρὸς μῦθον ἔειπεν:
 
+![Image](http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/deepzoom/hmt/e3bifolio/v1/E3_127v_128r.tif&RGN=0.3100,0.4378,0.09574,0.02411&wID=5000&CVT=JPEG)![Image](http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/deepzoom/hmt/vbbifolio/v1/vb_132v_133r.tif&RGN=0.2465,0.4513,0.09451,0.02477&wID=5000&CVT=JPEG)
+
 **Final thoughts:**
 
 tendencies, not absolute laws

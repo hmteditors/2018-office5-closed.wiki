@@ -4,7 +4,7 @@
 
 **Initial question:** how should we index this scholion marker?
 
-![Image](http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/deepzoom/hmt/e3bifolio/v1/E3_128v_129r.tif&RGN=0.3413,0.3965,0.06929,0.01982&wID=250&CVT=JPEG "Upsilon 1.1, line 10.204") ![Image](http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/deepzoom/hmt/vbbifolio/v1/vb_133v_134r.tif&RGN=0.3359,0.4052,0.07996,0.02640&wID=250&CVT=JPEG "Venetus B, line 10.204") 
+![Image](http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/deepzoom/hmt/e3bifolio/v1/E3_128v_129r.tif&RGN=0.3413,0.3965,0.06929,0.01982&wID=250&CVT=JPEG "Upsilon 1.1, line 10.204") ![Image](http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/deepzoom/hmt/vbbifolio/v1/vb_133v_134r.tif&RGN=0.3359,0.4052,0.07996,0.02640&wID=250&CVT=JPEG "Venetus B, line 10.204")
 
 Does this **γ'** "belong" to `ἀνὴρ` or `πεπίθοιθ'`?
 
@@ -14,7 +14,7 @@ Does this **γ'** "belong" to `ἀνὴρ` or `πεπίθοιθ'`?
 
 **Initial possibilities:**
 
-![Image](http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/deepzoom/hmt/e3bifolio/v1/E3_128v_129r.tif&RGN=0.3413,0.3965,0.06929,0.01982&wID=250&CVT=JPEG "Upsilon 1.1, line 10.204") ![Image](http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/deepzoom/hmt/vbbifolio/v1/vb_133v_134r.tif&RGN=0.3359,0.4052,0.07996,0.02640&wID=250&CVT=JPEG "Venetus B, line 10.204") 
+![Image](http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/deepzoom/hmt/e3bifolio/v1/E3_128v_129r.tif&RGN=0.3413,0.3965,0.06929,0.01982&wID=250&CVT=JPEG "Upsilon 1.1, line 10.204") ![Image](http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/deepzoom/hmt/vbbifolio/v1/vb_133v_134r.tif&RGN=0.3359,0.4052,0.07996,0.02640&wID=250&CVT=JPEG "Venetus B, line 10.204")
 
 *  sloppy, *but* the lemma is `ἀνὴρ`
 * the scribe follows convention; the lemma is `ἀνὴρ`
@@ -23,11 +23,11 @@ Does this **γ'** "belong" to `ἀνὴρ` or `πεπίθοιθ'`?
 
 ---
 
-**Context:**  Nestor's address
+**Context:**  Nestor's address, 10.204-10.206
 
-*Iliad* 10.204-10.206
 
-![Image](http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/deepzoom/hmt/e3bifolio/v1/E3_128v_129r.tif&RGN=0.2472,0.3970,0.2046,0.05432&wID=5000&CVT=JPEG)
+
+[![*Iliad* 10.204-10.206](http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/deepzoom/hmt/e3bifolio/v1/E3_128v_129r.tif&RGN=0.2472,0.3970,0.2046,0.05432&wID=5000&CVT=JPEG)](http://www.homermultitext.org/ict2/?urn=urn:cite2:hmt:e3bifolio.v1:E3_128v_129r)
 
 > O friends, would not some man be persuaded by his very own
 daring spirit, among the greathearted Trojans
@@ -50,16 +50,18 @@ to go, if he might seize one of the enemies straying [between the camps]-
 Ηe begins from the case itself- because he did not need introductions but quickness of counsel at such a time- hypothetically he does not begin in a commanding way-
 
 ---
+
 *Iliad* 10.204-10.206
 ![Image](http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/deepzoom/hmt/e3bifolio/v1/E3_128v_129r.tif&RGN=0.2472,0.3970,0.2046,0.05432&wID=5000&CVT=JPEG)
 
 
-It is also good not to choose one person- because he would harm him, as while disregarding his safety, he would also shame the others- thus, putting the ambition to the best amongst one another- He did not criticize the meek, but he has permitted them silence without reproach- 
+It is also good not to choose one person- because he would harm him, as while disregarding his safety, he would also shame the others- thus, putting the ambition to the best amongst one another- He did not criticize the meek, but he has permitted them silence without reproach-
 
 ---
 
 *Iliad* 10.204-10.206
-![Image](http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/deepzoom/hmt/e3bifolio/v1/E3_128v_129r.tif&RGN=0.2472,0.3970,0.2046,0.05432&wID=5000&CVT=JPEG)
+
+![](http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/deepzoom/hmt/e3bifolio/v1/E3_128v_129r.tif&RGN=0.2472,0.3970,0.2046,0.05432&wID=5000&CVT=JPEG)
 
 
 
@@ -80,17 +82,16 @@ What choices does the scribe make when marking a lemma?
 
 
 ---
-**Across folios:**
 
-*Exempla from Upsilon 1.1, 127v-129v, Venetus B, 132v-134v (inclus.)*
+**Across folios:**  Upsilon 1.1, 127v-129v, Venetus B, 132v-134v
 
 "General" position of scholion marker:
 
-![Image](http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/deepzoom/hmt/e3bifolio/v1/E3_128v_129r.tif&RGN=0.3758,0.3115,0.04961,0.02065&wID=250&CVT=JPEG "Upsilon 1.1, 128v") ![Image](http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/deepzoom/hmt/vbbifolio/v1/vb_133v_134r.tif&RGN=0.5608,0.4968,0.04661,0.02155&wID=250&CVT=JPEG "Venetus B, 134r")
+![Venetus B, 134r](http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/deepzoom/hmt/e3bifolio/v1/E3_128v_129r.tif&RGN=0.3758,0.3115,0.04961,0.02065&wID=250&CVT=JPEG "Upsilon 1.1, 128v") ![Image](http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/deepzoom/hmt/vbbifolio/v1/vb_133v_134r.tif&RGN=0.5608,0.4968,0.04661,0.02155&wID=250&CVT=JPEG "Venetus B, 134r")
 
-![Image](http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/deepzoom/hmt/e3bifolio/v1/E3_128v_129r.tif&RGN=0.2470,0.4308,0.03317,0.02148&wID=250&CVT=JPEG "Upsilon 1.1, 128v") ![Image](http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/deepzoom/hmt/e3bifolio/v1/E3_130v_131r.tif&RGN=0.2648,0.7104,0.02282,0.01635&wID=250&CVT=JPEG "Upsilon 1.1, 130v")
+![Upsilon 1.1, 128v](http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/deepzoom/hmt/e3bifolio/v1/E3_128v_129r.tif&RGN=0.2470,0.4308,0.03317,0.02148&wID=250&CVT=JPEG) ![Image](http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/deepzoom/hmt/e3bifolio/v1/E3_130v_131r.tif&RGN=0.2648,0.7104,0.02282,0.01635&wID=250&CVT=JPEG "Upsilon 1.1, 130v")
 
-*near front*, *avoid accents and breathings*, **ταυ* and *πι* attractive surfaces*
+
 
 ---
 
@@ -116,7 +117,6 @@ It is likely that because of the pains after a long day he [Diomedes] did not no
 
 ---
 
-Venetus A !!!!
 
 ![Image](http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/deepzoom/hmt/vaimg/2017a/VA129RN_0301.tif&RGN=0.5888,0.3382,0.2146,0.07220&wID=5000&CVT=JPEG "Venetus A 129r, scholion on λὰξ ποδὶ κινήσας")
 
@@ -125,8 +125,11 @@ Because [the formula] is transposed from here into the Odyssey on the bed of Pei
 ---
 
 *Odyssey* 15.43-45
+
 > ἡ μὲν ἄρ᾽ ὣς εἰποῦσ᾽ ἀπέβη πρὸς μακρὸν Ὄλυμπον,
+>
 > αὐτὰρ ὁ Νεστορίδην ἐξ ἡδέος ὕπνου ἔγειρεν
+> 
 > **λὰξ ποδὶ κινήσας**,  καί μιν πρὸς μῦθον ἔειπεν:
 
 ![Image](http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/deepzoom/hmt/e3bifolio/v1/E3_127v_128r.tif&RGN=0.3100,0.4378,0.09574,0.02411&wID=250&CVT=JPEG "LEMMA Upsilon 1.1 127v, 10.158")![Image](http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/deepzoom/hmt/vbbifolio/v1/vb_132v_133r.tif&RGN=0.2465,0.4513,0.09451,0.02477&wID=250&CVT=JPEG "LEMMA Venetus B 132v, 10.158")
@@ -134,4 +137,3 @@ Because [the formula] is transposed from here into the Odyssey on the bed of Pei
 ---
 
 **Final Thoughts**
-

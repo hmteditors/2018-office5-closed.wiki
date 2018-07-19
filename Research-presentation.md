@@ -37,7 +37,7 @@ Scholion **γ'**
 καὶ τὸ αὐθαίρετον- οὐ γὰρ ἐμοί φησί πεπίθοιθ᾽ ἀλλ᾽ εᾧ αὐτοῦ θυμῷ καὶ 
 τολμήεντι- ὅ ἐστι περὶεκτικὸν τῆς προκειμένης πράξεως`
 
-> Ηe begins from the case itself- because he did not need introductions but quickness of counsel at such a time- hypothetically he does not begin in a commanding way- it is also good not to choose one person- because he would harm him, as while disregarding his safety, he would also shame the others- thus, putting the ambition to the best amongst one another- He did not criticize the meek, but he has permitted them silence without reproach- the self-choosing is also good- because he does not say `πεπίθοιθ᾽ εμοι` (can be convinced by me) but `εᾧ αὐτοῦ θυμῷ` (by his very own spirit) and `τολμήεντι` (daring)- so that it all encapsulates the proposed deed. 
+> Ηe begins from the case itself- because he did not need introductions but quickness of counsel at such a time- hypothetically he does not begin in a commanding way- it is also good not to choose one person- because he would harm him, as while disregarding his safety, he would also shame the others- thus, putting the ambition to the best amongst one another- He did not criticize the meek, but he has permitted them silence without reproach- the self-choosing is also good- because he does not say `πεπίθοιθ᾽ ἐμοί` (can be convinced by me) but `εᾧ αὐτοῦ θυμῷ` (by his very own spirit) and `τολμήεντι` (daring)- so that it all encapsulates the proposed deed. 
 
 **New possibility:**
 * the scribe makes the marker ambiguous on purpose - one-word lemma not necessarily most precise
@@ -48,7 +48,12 @@ What choices does the scribe make when marking a lemma?
 **Across folios:**
 1. "general" position of scholion marker
 
+![Image](http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/deepzoom/hmt/e3bifolio/v1/E3_128v_129r.tif&RGN=0.3758,0.3115,0.04961,0.02065&wID=250&CVT=JPEG "Upsilon 1.1, 10.199")
+
+![Image](http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/deepzoom/hmt/e3bifolio/v1/E3_128v_129r.tif&RGN=0.2470,0.4308,0.03317,0.02148&wID=250&CVT=JPEG "Upsilon 1.1, 10.206")
+
 *near front*
+
 
 *avoid accents and breathings*
 

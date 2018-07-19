@@ -16,9 +16,9 @@ Does this **γ'** "belong" to `ἀνὴρ` or `πεπίθοιθ'`?
 
 ![Image](http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/deepzoom/hmt/e3bifolio/v1/E3_128v_129r.tif&RGN=0.3413,0.3965,0.06929,0.01982&wID=250&CVT=JPEG "Upsilon 1.1, line 10.204") ![Image](http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/deepzoom/hmt/vbbifolio/v1/vb_133v_134r.tif&RGN=0.3359,0.4052,0.07996,0.02640&wID=250&CVT=JPEG "Venetus B, line 10.204")
 
-*  sloppy, *but* the lemma is `ἀνὴρ`
-* the scribe follows convention; the lemma is `ἀνὴρ`
-* the scribe is sloppy, *but* the lemma is `πεπίθοιθ'`
+* lemma is `ἀνὴρ` and the Venetus B scribe is either straying from...
+* ...or following "convention"
+* lemma is `πεπίθοιθ'`
 
 
 ---
@@ -38,34 +38,13 @@ Trojans, if he might seize one of the enemies straying [between the camps]
 
 [Scholion **γ'**](http://www.homermultitext.org/ict2/?urn=urn:cite2:hmt:e3bifolio.v1:E3_128v_129r@0.1305,0.2361,0.1111,0.2938)
 
-ἐξ αὐτοῦ τοῦ πράγματος ἄρχεται- οὐκ ἔδει γᾶρ προοιμίων ἀλλ᾽ ὀξυβουλίας ἐν τῷ τοιούτῳ καιρῷ- ὑποθετικῶς δὲ ἄρχεται οὐ προστακτικῶς- εὖ δὲ καὶ τὸ μὴ ἕνα έκλέξασθαι- ἐλύπει γὰρ αὐτον ὡς καταφρονῶν τῆς αὐτοῦ σωτηρίας καὶ τοὺς λοιποὺς ηἴσχυνε- φιλοτιμίαν οὖν τοῖς ἀρίστοις ἐις ἀλλήλους ἐμβαλὼν. τοὺς ἀτόλμους οὐκ ἤλεγξεν. ἀλλ᾽ ἡσυχίαν αὐτοῖς ἀνεπίφθονον δέδωκεν- εὖ δὲ
-καὶ τὸ αὐθαίρετον- οὐ γὰρ ἐμοί φησί πεπίθοιθ᾽ ἀλλ᾽ εᾧ αὐτοῦ θυμῷ καὶ τολμήεντι- ὅ ἐστι περὶεκτικὸν τῆς προκειμένης πράξεως⁑
-
----
-
-*Iliad* 10.204-10.206
-![Image](http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/deepzoom/hmt/e3bifolio/v1/E3_128v_129r.tif&RGN=0.2472,0.3970,0.2046,0.05432&wID=5000&CVT=JPEG)
+**Ηe begins from the matter itself,** for there was not need of introductions but quickness of counsel at such a time, but he begins in the optative, not the imperative.
 
 
-Ηe begins from the case itself- because he did not need introductions but quickness of counsel at such a time- hypothetically he does not begin in a commanding way-
-
----
-
-*Iliad* 10.204-10.206
-![Image](http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/deepzoom/hmt/e3bifolio/v1/E3_128v_129r.tif&RGN=0.2472,0.3970,0.2046,0.05432&wID=5000&CVT=JPEG)
+It is also good **to choose not one person,** for he would harm him, as while disregarding his safety, he would also shame the others, thus striking ambition among the best against one another. He did not criticize the meek, but he has permitted them silence without reproach.
 
 
-It is also good not to choose one person- because he would harm him, as while disregarding his safety, he would also shame the others- thus, putting the ambition to the best amongst one another- He did not criticize the meek, but he has permitted them silence without reproach-
-
----
-
-*Iliad* 10.204-10.206
-
-![](http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/deepzoom/hmt/e3bifolio/v1/E3_128v_129r.tif&RGN=0.2472,0.3970,0.2046,0.05432&wID=5000&CVT=JPEG)
-
-
-
-The self-choosing is also good- because he does not say `πεπίθοιθ᾽ ἐμοί` (can be convinced by me) but `εᾧ αὐτοῦ θυμῷ` (by his very own spirit) and `τολμήεντι` (daring)- so that it all encapsulates the proposed deed.
+The **self-choosing** is also good, for he does not say `πεπίθοιθ᾽ ἐμοί` (can be convinced by me) but `εᾧ αὐτοῦ θυμῷ` (by his very own spirit) and `τολμήεντι` (daring) so that it all encapsulates the proposed deed.
 
 
 ---

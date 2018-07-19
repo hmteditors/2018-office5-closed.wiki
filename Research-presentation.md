@@ -48,16 +48,18 @@ What choices does the scribe make when marking a lemma?
 **Across folios:**
 1. "general" position of scholion marker
 
-near front
+*near front*
 
-avoid accents and breathings
+*avoid accents and breathings*
 
-*ταυ* and *πι* attractive surfaces
+**ταυ* and *πι* attractive surfaces*
 
 2. extreme cases - possible reasons
 
+highlighting prefix
 
 3. analogous examples to first case
+
 
 
 

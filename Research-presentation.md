@@ -84,18 +84,23 @@ What choices does the scribe make when marking a lemma?
 
 *Exempla from Upsilon 1.1, 127v-129v, Venetus B, 132v-134v (inclus.)*
 
+"General" position of scholion marker:
+
 ![Image](http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/deepzoom/hmt/e3bifolio/v1/E3_128v_129r.tif&RGN=0.3758,0.3115,0.04961,0.02065&wID=250&CVT=JPEG "Upsilon 1.1, 128v") ![Image](http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/deepzoom/hmt/vbbifolio/v1/vb_133v_134r.tif&RGN=0.5608,0.4968,0.04661,0.02155&wID=250&CVT=JPEG "Venetus B, 134r")
 
-![Image](http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/deepzoom/hmt/e3bifolio/v1/E3_128v_129r.tif&RGN=0.2470,0.4308,0.03317,0.02148&wID=250&CVT=JPEG "Upsilon 1.1, 10.206")
+![Image](http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/deepzoom/hmt/e3bifolio/v1/E3_128v_129r.tif&RGN=0.2470,0.4308,0.03317,0.02148&wID=250&CVT=JPEG "Upsilon 1.1, 10.206") 
 
-"general" position of scholion marker
 *near front*, *avoid accents and breathings*, **ταυ* and *πι* attractive surfaces*
-
 
 ---
 
+Possibly meaningful:
 
-3. analogous examples to first case
+![Image](http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/deepzoom/hmt/e3bifolio/v1/E3_129v_130r.tif&RGN=0.3065,0.4404,0.03252,0.02245&wID=250&CVT=JPEG "Upsilon 1.1, 129v")
+
+---
+
+Analogous to our first case:
 
 ![Image](http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/deepzoom/hmt/e3bifolio/v1/E3_127v_128r.tif&RGN=0.3108,0.4376,0.04750,0.02508&wID=250&CVT=JPEG "Upsilon 1.1 127v, 10.158") ![Image](http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/deepzoom/hmt/vbbifolio/v1/vb_132v_133r.tif&RGN=0.2465,0.4493,0.04864,0.02710&wID=250&CVT=JPEG "Venetus B 132v, 10.158")
 

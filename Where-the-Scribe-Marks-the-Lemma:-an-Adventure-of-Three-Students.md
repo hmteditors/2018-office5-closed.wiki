@@ -16,16 +16,13 @@ If we accept the premises that:
 
 we are unable to precisely account for this conflict between the Upsilon manuscript and the Venetus B. 
 
-###
 
-At first, we explored possibilities that still account for a binary interpretation, which also required "correcting" one of the scribes. 
+**At first,** we explored possibilities still subscribing to a binary interpretation, which also required "correcting" one of the scribes. Starting out, we (somewhat arbitrarily) decided to use the Upsilon manuscript as the basis, against which we compared the Venetus B. Thus, we accepted that the marker in the Upsilon manuscript is over `πεπίθοιθ'`. We still needed to think about identifying conventions for scholion marker placement if we were going to back up a judgment one way or the other, but this allowed us to run through the options available.
 
-![Image](http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/deepzoom/hmt/e3bifolio/v1/E3_128v_129r.tif&RGN=0.3413,0.3965,0.06929,0.01982&wID=250&CVT=JPEG "Upsilon 1.1, line 10.204") ![Image](http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/deepzoom/hmt/vbbifolio/v1/vb_133v_134r.tif&RGN=0.3359,0.4052,0.07996,0.02640&wID=250&CVT=JPEG "Venetus B, line 10.204")
 
-* lemma is `ἀνὴρ` and the Venetus B scribe is either straying from...
-* ...or following "convention"
-* lemma is `πεπίθοιθ'`
+Among the implicit assumptions in our work is that the two manuscripts share a common direct source, whose markers and scholia dictate the structure of the Venetus B and Upsilon 1.1. Since the scholia attributed to this mark are identical in both manuscripts, we should approach them as a singular scholion, and there should be a definite answer for which word we can tag as the lemma.
 
+The first possibility is that the convention is to place the marker over the beginning of its referent and the Venetus B scribe has placed his marker over `ἀνὴρ`, but that "sloppily" placing it on the end invites ambiguity. Second, if placing the marker over the end of its referent is perfectly in order, as the Venetus B scribe does for `ἀνὴρ`, the scribe of the Upsilon manuscript has disorderly placed his over the beginning of `πεπίθοιθ'`. Third, it could be the case that the correct tagged word is `πεπίθοιθ'`, but both scribes have placed the  **γ'** too far to the left, making it ambiguous. To glean the correct tag, we need to search the content of the scholion itself.
 
 
 ### The Greek Interpreter

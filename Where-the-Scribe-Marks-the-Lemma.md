@@ -1,18 +1,24 @@
+### The Ambiguous Mark
 
 Our culminating research project for the 2018 Seminar started with a pretty simple argument in our office:
 
-How should we index this scholion marker?
+How should we index this scholion marker? Does this **γ'** "belong" to `ἀνὴρ` or `πεπίθοιθ'`?
 
 ![Image](http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/deepzoom/hmt/e3bifolio/v1/E3_128v_129r.tif&RGN=0.3413,0.3965,0.06929,0.01982&wID=250&CVT=JPEG "Upsilon 1.1, line 10.204") ![Image](http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/deepzoom/hmt/vbbifolio/v1/vb_133v_134r.tif&RGN=0.3359,0.4052,0.07996,0.02640&wID=250&CVT=JPEG "Venetus B, line 10.204")
 
-Th
-Does this **γ'** "belong" to `ἀνὴρ` or `πεπίθοιθ'`?
+When we learned to index scholion markers, we silently accepted that each marker could only tag itself to one referent. This is reflected in the image citation that we grab and how we end the URNs.
 
+However, while the marker is placed above `πεπίθοιθ'` in the Upsilon manuscript, it seems rather to be placed over `ἀνὴρ` in Venetus B. This is the case even though the referenced scholia in both manuscripts are the same.
 
----
+If we accept the premises that:
+1. each scholion marker is tagged to only one referent,
+2. and the content of the scholion dictates the placement of the marker,
 
+we are unable to precisely account for this conflict between the Upsilon manuscript and the Venetus B. 
 
-**Possibilities:**
+###
+
+At first, we explored possibilities that still account for a binary interpretation, which also required "correcting" one of the scribes. 
 
 ![Image](http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/deepzoom/hmt/e3bifolio/v1/E3_128v_129r.tif&RGN=0.3413,0.3965,0.06929,0.01982&wID=250&CVT=JPEG "Upsilon 1.1, line 10.204") ![Image](http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/deepzoom/hmt/vbbifolio/v1/vb_133v_134r.tif&RGN=0.3359,0.4052,0.07996,0.02640&wID=250&CVT=JPEG "Venetus B, line 10.204")
 
@@ -21,7 +27,8 @@ Does this **γ'** "belong" to `ἀνὴρ` or `πεπίθοιθ'`?
 * lemma is `πεπίθοιθ'`
 
 
----
+
+### The Greek Interpreter
 
 **Context:**  Nestor's address, 10.204-10.206
 
@@ -34,8 +41,7 @@ daring spirit to go among the greathearted
 Trojans, if he might seize one of the enemies straying [between the camps]
 
 
----
-
+### Three Garridebs
 
 [Scholion **γ'**](http://www.homermultitext.org/ict2/?urn=urn:cite2:hmt:e3bifolio.v1:E3_128v_129r@0.1305,0.2361,0.1111,0.2938)
 
@@ -85,7 +91,7 @@ Possibly meaningful:
 
 ![](http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/deepzoom/hmt/e3bifolio/v1/E3_131v_132r.tif&RGN=0.3540,0.4412,0.06144,0.02370&wID=250&CVT=JPEG "Upsilon 1.1, 131v")
 
----
+### The Sign of the Five:
 
 Analogous to our first case:
 

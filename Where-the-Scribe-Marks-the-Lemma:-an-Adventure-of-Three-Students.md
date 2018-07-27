@@ -41,34 +41,34 @@ Trojans, if he might seize one of the enemies straying [between the camps]
 When we turned from here to the lengthy
 [Scholion **γ'**](http://www.homermultitext.org/ict2/?urn=urn:cite2:hmt:e3bifolio.v1:E3_128v_129r@0.1305,0.2361,0.1111,0.2938), we found that the scholion couldn't be pinned down to one simple point. Instead, it compacts three different points, all explaining why Nestor presents his plan in the manner that he does.
 
+**1.** The scholiast first remarks on Nestor's unassuming address
+
 * **Ηe begins from the matter itself,** for there was not need of introductions but quickness of counsel at such a time, but he begins in the optative, not the imperative...*
 
 The first point highlights the optative mood of the verb, which would suggest that the scholion hinges on `πεπίθοιθ'`. 
 
----
-However, the scribe continues, saying that: 
+
+**2.** However, the scribe continues, saying that: 
 
 *...It is also good **to choose not one person,** for he would harm him, as while disregarding his safety, he would also shame the others, thus striking ambition among the best against one another. He did not criticize the meek, but he has permitted them silence without reproach...*
 
 This point is directly concerned with `τις ἀνὴρ`, and so the call for someone as yet unidentified to step up to the plate.
 
----
-The third point is not concerned with either `ἀνὴρ` or `πεπίθοιθ'`but instead specifically with the described persuasive agent:
+**3.** The third point is not concerned with either `ἀνὴρ` or `πεπίθοιθ'`but instead specifically with the described persuasive agent:
 
-*...The **self-choosing** is also good, for he does not say `πεπίθοιθ᾽ ἐμοί` (can be convinced by me) but `εᾧ αὐτοῦ θυμῷ` (by his very own spirit) and `τολμήεντι` (daring) so that it all encapsulates the proposed deed.*
+*...The **self-choosing** is also good, for he does not say `πεπίθοιθ᾽ ἐμοί` (can be convinced by me) but*`εᾧ αὐτοῦ θυμῷ`* (by his very own spirit) and *`τολμήεντι`* (daring) so that it all encapsulates the proposed deed.*
 
 This third point is interested in Nestor's deference to a man's own daring, instead of dogged loyalty to Nestor's directive. This point is focused on the phrase `εᾧ αὐτοῦ θυμῷ τολμήεντι`.
 
 
----
+The scholion doesn't offer a satisfying resolution to the question of which word is being tagged by the marker as a lemma. The persisting ambiguity, clearly not simply the fault of a sloppy scribe, seemed to contradict what we had seen so far in the specificity and clarity of scholion markers. It is not uncommon within the Upsilon 1.1 and Venetus B to see two scholion markers in one line, recording wholly different observations, hinging on different focal words. 
+How, in opposition to clear, precise convention, had such imprecision manifested with our scholion marker?
 
+Unless we made a mistake by conflating ambiguity with imprecision. When one of our team members challenged this assumption, we were able to formulate a **new possibility:**
 
-**New possibility:**
+* the scribe makes the marker ambiguous on purpose - a one-word lemma is not necessarily the most precise way of compacting complex observations about the text.
 
-* the scribe makes the marker ambiguous on purpose - one-word lemma not necessarily most precise
-
----
-
+Under this new possibility, 
 
 What choices does the scribe make when marking a lemma?
 

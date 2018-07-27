@@ -4,7 +4,7 @@ Our culminating research project for the 2018 Seminar started with a pretty simp
 
 How should we index this scholion marker? Does this **γ'** "belong" to `ἀνὴρ` or `πεπίθοιθ'`?
 
-![Image](http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/deepzoom/hmt/e3bifolio/v1/E3_128v_129r.tif&RGN=0.3413,0.3965,0.06929,0.01982&wID=250&CVT=JPEG "Upsilon 1.1, line 10.204") ![Image](http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/deepzoom/hmt/vbbifolio/v1/vb_133v_134r.tif&RGN=0.3359,0.4052,0.07996,0.02640&wID=250&CVT=JPEG "Venetus B, line 10.204")
+![](http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/deepzoom/hmt/e3bifolio/v1/E3_128v_129r.tif&RGN=0.3413,0.3965,0.06929,0.01982&wID=250&CVT=JPEG "Upsilon 1.1, line 10.204") ![Image](http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/deepzoom/hmt/vbbifolio/v1/vb_133v_134r.tif&RGN=0.3359,0.4052,0.07996,0.02640&wID=250&CVT=JPEG "Venetus B, line 10.204")
 
 When we learned to index scholion markers, we silently accepted that each marker could only tag itself to one referent. This is reflected in the image citation that we grab and how we end the URNs.
 
@@ -22,14 +22,13 @@ we are unable to precisely account for this conflict between the Upsilon manuscr
 
 Among the implicit assumptions in our work is that the two manuscripts share a common direct source, whose markers and scholia dictate the structure of the Venetus B and Upsilon 1.1. Since the scholia attributed to this mark are identical in both manuscripts, we should approach them as a singular scholion, and there should be a definite answer for which word we can tag as the lemma.
 
-The first possibility is that the convention is to place the marker over the beginning of its referent and the Venetus B scribe has placed his marker over `ἀνὴρ`, but that "sloppily" placing it on the end invites ambiguity. Second, if placing the marker over the end of its referent is perfectly in order, as the Venetus B scribe does for `ἀνὴρ`, the scribe of the Upsilon manuscript has disorderly placed his over the beginning of `πεπίθοιθ'`. Third, it could be the case that the correct tagged word is `πεπίθοιθ'`, but both scribes have placed the  **γ'** too far to the left, making it ambiguous. To glean the correct tag, we need to search the content of the scholion itself.
+The first possibility is that the convention is to place the marker over the beginning of its referent and the Venetus B scribe has placed his marker over `ἀνὴρ`, but that "sloppily" placing it on the end invites ambiguity. Second, if placing the marker over the end of its referent is perfectly in order, as the Venetus B scribe does for `ἀνὴρ`, the scribe of the Upsilon manuscript has disorderly placed his over the beginning of `πεπίθοιθ'`. Third, it could be the case that the correct tagged word is `πεπίθοιθ'`, but both scribes have placed the  **γ'** too far to the left, making it ambiguous. To glean the correct tag, we need to understand the content of the scholion itself.
 
 
 ### The Greek Interpreter
+The first step, of course, is to take a look at the Iliadic **Context:**  Nestor's address, 10.204-10.206
 
-**Context:**  Nestor's address, 10.204-10.206
-
-
+*The Greeks have been rousted from sleep for a midnight assembly, and Nestor proposes a night raid of the enemy camps.*
 
 [![*Iliad* 10.204-10.206](http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/deepzoom/hmt/e3bifolio/v1/E3_128v_129r.tif&RGN=0.2472,0.3970,0.2046,0.05432&wID=5000&CVT=JPEG)](http://www.homermultitext.org/ict2/?urn=urn:cite2:hmt:e3bifolio.v1:E3_128v_129r)
 
@@ -39,18 +38,26 @@ Trojans, if he might seize one of the enemies straying [between the camps]
 
 
 ### Three Garridebs
+When we turned from here to the lengthy
+[Scholion **γ'**](http://www.homermultitext.org/ict2/?urn=urn:cite2:hmt:e3bifolio.v1:E3_128v_129r@0.1305,0.2361,0.1111,0.2938), we found that the scholion couldn't be pinned down to one simple point. Instead, it compacts three different points, all explaining why Nestor presents his plan in the manner that he does.
 
-[Scholion **γ'**](http://www.homermultitext.org/ict2/?urn=urn:cite2:hmt:e3bifolio.v1:E3_128v_129r@0.1305,0.2361,0.1111,0.2938)
+* **Ηe begins from the matter itself,** for there was not need of introductions but quickness of counsel at such a time, but he begins in the optative, not the imperative...*
 
-**Ηe begins from the matter itself,** for there was not need of introductions but quickness of counsel at such a time, but he begins in the optative, not the imperative...
-
----
-
-...It is also good **to choose not one person,** for he would harm him, as while disregarding his safety, he would also shame the others, thus striking ambition among the best against one another. He did not criticize the meek, but he has permitted them silence without reproach...
+The first point highlights the optative mood of the verb, which would suggest that the scholion hinges on `πεπίθοιθ'`. 
 
 ---
+However, the scribe continues, saying that: 
 
-...The **self-choosing** is also good, for he does not say `πεπίθοιθ᾽ ἐμοί` (can be convinced by me) but `εᾧ αὐτοῦ θυμῷ` (by his very own spirit) and `τολμήεντι` (daring) so that it all encapsulates the proposed deed.
+*...It is also good **to choose not one person,** for he would harm him, as while disregarding his safety, he would also shame the others, thus striking ambition among the best against one another. He did not criticize the meek, but he has permitted them silence without reproach...*
+
+This point is directly concerned with `τις ἀνὴρ`, and so the call for someone as yet unidentified to step up to the plate.
+
+---
+The third point is not concerned with either `ἀνὴρ` or `πεπίθοιθ'`but instead specifically with the described persuasive agent:
+
+*...The **self-choosing** is also good, for he does not say `πεπίθοιθ᾽ ἐμοί` (can be convinced by me) but `εᾧ αὐτοῦ θυμῷ` (by his very own spirit) and `τολμήεντι` (daring) so that it all encapsulates the proposed deed.*
+
+This third point is interested in Nestor's deference to a man's own daring, instead of dogged loyalty to Nestor's directive. This point is focused on the phrase `εᾧ αὐτοῦ θυμῷ τολμήεντι`.
 
 
 ---

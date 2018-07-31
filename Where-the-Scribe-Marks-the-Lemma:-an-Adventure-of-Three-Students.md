@@ -6,16 +6,17 @@ How should we index this scholion marker? Does this **γ'** "belong" to `ἀν�
 
 ![](http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/deepzoom/hmt/e3bifolio/v1/E3_128v_129r.tif&RGN=0.3413,0.3965,0.06929,0.01982&wID=250&CVT=JPEG "Upsilon 1.1, line 10.204") ![Image](http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/deepzoom/hmt/vbbifolio/v1/vb_133v_134r.tif&RGN=0.3359,0.4052,0.07996,0.02640&wID=250&CVT=JPEG "Venetus B, line 10.204")
 
-When we learned to index scholion markers, we silently accepted that each marker could only tag itself to one referent. This is reflected in the image citation that we grab and how we end the URNs.
+When we learned to index scholion markers, we silently accepted that each marker could only tag itself to a one-word referent. This is reflected in the image citation that we grab and how we end the URNs, both of which pair one scholion marker to a one-word referent.
 
-However, while the marker is placed above `πεπίθοιθ'` in the Upsilon manuscript, it seems rather to be placed over `ἀνὴρ` in Venetus B. This is the case even though the referenced scholia in both manuscripts are the same.
+However, while the marker is placed above `πεπίθοιθ'` in the Upsilon manuscript, it seems rather to be placed over `ἀνὴρ` in the Venetus B. This is the case even though the referenced scholia in both manuscripts are the same.
 
 If we accept the premises that:
-1. each scholion marker is tagged to only one referent,
+1. each scholion marker is tagged to a one-word referent,
 2. and the content of the scholion dictates the placement of the marker,
 
 we are unable to precisely account for this conflict between the Upsilon manuscript and the Venetus B. 
 
+---
 
 **At first,** we explored possibilities still subscribing to a binary interpretation, which also required "correcting" one of the scribes. Starting out, we (somewhat arbitrarily) decided to use the Upsilon manuscript as the basis, against which we compared the Venetus B. Thus, we accepted that the marker in the Upsilon manuscript is over `πεπίθοιθ'`. We still needed to think about identifying conventions for scholion marker placement if we were going to back up a judgment one way or the other, but this allowed us to run through the options available.
 

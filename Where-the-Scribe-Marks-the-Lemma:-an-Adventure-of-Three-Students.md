@@ -6,7 +6,7 @@ How should we index this scholion marker? Does this **γ'** "belong" to `ἀν�
 
 ![](http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/deepzoom/hmt/e3bifolio/v1/E3_128v_129r.tif&RGN=0.3413,0.3965,0.06929,0.01982&wID=250&CVT=JPEG "Upsilon 1.1, line 10.204") ![Image](http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/deepzoom/hmt/vbbifolio/v1/vb_133v_134r.tif&RGN=0.3359,0.4052,0.07996,0.02640&wID=250&CVT=JPEG "Venetus B, line 10.204")
 
-When we learned to index scholion markers, we silently accepted that each marker could only tag itself to a one-word referent. This is reflected in the image citation that we grab and how we end the URNs, both of which pair one scholion marker to a one-word referent.
+When we learned to index scholion markers, we silently accepted that each marker could only tag itself to a one-word referent. This is reflected in the image citation that we grab and how we end the URNs, both of which pair each scholion marker to a one-word referent.
 
 However, while the marker is placed above `πεπίθοιθ'` in the Upsilon manuscript, it seems rather to be placed over `ἀνὴρ` in the Venetus B. This is the case even though the referenced scholia in both manuscripts are the same.
 
@@ -18,24 +18,21 @@ we are unable to precisely account for this conflict between the Upsilon manuscr
 
 ---
 
-**At first,** we explored possibilities still subscribing to a binary interpretation, which also required "correcting" one of the scribes. Starting out, we (somewhat arbitrarily) decided to use the Upsilon manuscript as the basis, against which we compared the Venetus B. Thus, we accepted that the marker in the Upsilon manuscript is over `πεπίθοιθ'`. We still needed to think about identifying conventions for scholion marker placement if we were going to back up a judgment one way or the other, but this allowed us to run through the options available.
+**At first,** we explored possibilities still subscribing to a binary interpretation (i.e. that the scholion marker could only belong to either `ἀνὴρ` or `πεπίθοιθ'`). This approach required "correcting" one of the scribes. Starting out, we (somewhat arbitrarily) decided to use the Upsilon manuscript as the basis, against which we compared the Venetus B. Thus, we accepted that the marker in the Upsilon manuscript is over `πεπίθοιθ'`. We still needed to think about identifying conventions for scholion marker placement if we were going to back up a judgment one way or the other, but this starting point allowed us to run through the potential cases.
 
+Among the implicit assumptions in our work is that the two manuscripts descend from a common ancestor, whose scholia and markers dictate the structure of the Venetus B and Upsilon 1.1. Since the scholia attributed to this mark are identical in both manuscripts, we should approach them as a singular scholion, and there should be a definite answer for which word we can tag as the lemma.
 
-Among the implicit assumptions in our work is that the two manuscripts share a common direct source, whose markers and scholia dictate the structure of the Venetus B and Upsilon 1.1. Since the scholia attributed to this mark are identical in both manuscripts, we should approach them as a singular scholion, and there should be a definite answer for which word we can tag as the lemma.
-
-The first possibility is that the convention is to place the marker over the beginning of its referent and the Venetus B scribe has placed his marker over `ἀνὴρ`, but that "sloppily" placing it on the end invites ambiguity. Second, if placing the marker over the end of its referent is perfectly in order, as the Venetus B scribe does for `ἀνὴρ`, the scribe of the Upsilon manuscript has disorderly placed his over the beginning of `πεπίθοιθ'`. Third, it could be the case that the correct tagged word is `πεπίθοιθ'`, but both scribes have placed the  **γ'** too far to the left, making it ambiguous. To glean the correct tag, we need to understand the content of the scholion itself.
+The first possibility is that the convention is to place the marker over the beginning of its referent, but the Venetus B scribe has placed his marker sloppily over the end of `ἀνὴρ`, creating ambiguity. Second, if placing the marker over the end of its referent is perfectly in order, as the Venetus B scribe does for `ἀνὴρ`, the scribe of the Upsilon manuscript has disorderly placed his over the beginning of `πεπίθοιθ'`. Third, it could be the case that the correct tagged word is `πεπίθοιθ'`, but both scribes have placed the marker too far to the left, making it ambiguous. To glean the correct tag, we needed to understand the content of the scholion itself.
 
 
 ### The Greek Interpreter
-The first step, of course, is to take a look at the Iliadic **Context:**  Nestor's address, 10.204-10.206
-
-*The Greeks have been rousted from sleep for a midnight assembly, and Nestor proposes a night raid of the enemy camps.*
+The first step, of course, is to take a look at the Iliadic context:  Nestor's address, 10.204-10.206. The Greeks have just been rousted from sleep for a midnight assembly, and Nestor proposes a night raid of the enemy camps.
 
 [![*Iliad* 10.204-10.206](http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/deepzoom/hmt/e3bifolio/v1/E3_128v_129r.tif&RGN=0.2472,0.3970,0.2046,0.05432&wID=5000&CVT=JPEG)](http://www.homermultitext.org/ict2/?urn=urn:cite2:hmt:e3bifolio.v1:E3_128v_129r)
 
-> O friends, would not some man be persuaded by his very own
+*"O friends, would not some man be persuaded by his very own
 daring spirit to go among the greathearted
-Trojans, if he might seize one of the enemies straying [between the camps]
+Trojans, if he might seize one of the enemies straying [between the camps]"*
 
 
 ### Three Garridebs
@@ -44,7 +41,7 @@ When we turned from here to the lengthy
 
 **1.** The scholiast first remarks on Nestor's unassuming address
 
-* **Ηe begins from the matter itself,** for there was not need of introductions but quickness of counsel at such a time, but he begins in the optative, not the imperative...*
+*"Ηe begins from the matter itself, for there was not need of introductions but quickness of counsel at such a time, but he begins in the **optative**, not the imperative...*
 
 The first point highlights the optative mood of the verb, which would suggest that the scholion hinges on `πεπίθοιθ'`. 
 
@@ -55,46 +52,57 @@ The first point highlights the optative mood of the verb, which would suggest th
 
 This point is directly concerned with `τις ἀνὴρ`, and so the call for someone as yet unidentified to step up to the plate.
 
-**3.** The third point is not concerned with either `ἀνὴρ` or `πεπίθοιθ'`but instead specifically with the described persuasive agent:
+**3.** The third point is not concerned with either `ἀνὴρ` or `πεπίθοιθ'` but instead specifically with the described persuasive agent:
 
-*...The **self-choosing** is also good, for he does not say `πεπίθοιθ᾽ ἐμοί` (can be convinced by me) but*`εᾧ αὐτοῦ θυμῷ`* (by his very own spirit) and *`τολμήεντι`* (daring) so that it all encapsulates the proposed deed.*
+*...The **self-choosing** is also good, for he does not say `πεπίθοιθ᾽ ἐμοί` (can be convinced by me) but `εᾧ αὐτοῦ θυμῷ` (by his very own spirit) and `τολμήεντι` (daring) so that it all encapsulates the proposed deed."*
 
-This third point is interested in Nestor's deference to a man's own daring, instead of dogged loyalty to Nestor's directive. This point is focused on the phrase `εᾧ αὐτοῦ θυμῷ τολμήεντι`.
+This third point is interested in Nestor's deference to a man's own courage, instead of dogged loyalty to Nestor's directive. This point is focused on the phrase `εᾧ αὐτοῦ θυμῷ τολμήεντι`.
 
 
 The scholion doesn't offer a satisfying resolution to the question of which word is being tagged by the marker as a lemma. The persisting ambiguity, clearly not simply the fault of a sloppy scribe, seemed to contradict what we had seen so far in the specificity and clarity of scholion markers. It is not uncommon within the Upsilon 1.1 and Venetus B to see two scholion markers in one line, recording wholly different observations, hinging on different focal words. 
 How, in opposition to clear, precise convention, had such imprecision manifested with our scholion marker?
 
-Unless we made a mistake by conflating ambiguity with imprecision. When one of our team members challenged this assumption, we were able to formulate a **new possibility:**
+Perhaps we made a mistake by conflating ambiguity with imprecision. When one of our team members challenged this assumption, we were able to formulate a **new possibility:**
 
 * the scribe makes the marker ambiguous on purpose - a one-word lemma is not necessarily the most precise way of compacting complex observations about the text.
 
-Under this new possibility, 
-
-What choices does the scribe make when marking a lemma?
-
+Under this new possibility, what choices does the scribe make when marking a lemma?
 
 ---
+
+To get a sense for whether conventions exist for determining scholion marker placement, we looked through some other foilos in the two manuscripts. Here are some of the observations we found:
 
 **Across folios:**  Upsilon 1.1, 127v-129v, Venetus B, 132v-134v
 
-"General" position of scholion marker:
+![Venetus B, 134r](http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/deepzoom/hmt/e3bifolio/v1/E3_128v_129r.tif&RGN=0.3758,0.3115,0.04961,0.02065&wID=250&CVT=JPEG "Upsilon 1.1, 128v")
 
-![Venetus B, 134r](http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/deepzoom/hmt/e3bifolio/v1/E3_128v_129r.tif&RGN=0.3758,0.3115,0.04961,0.02065&wID=250&CVT=JPEG "Upsilon 1.1, 128v") ![Image](http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/deepzoom/hmt/vbbifolio/v1/vb_133v_134r.tif&RGN=0.5608,0.4968,0.04661,0.02155&wID=250&CVT=JPEG "Venetus B, 134r")
+The marker is placed as far left within a word as possible. Here, the `δ` in `διεφαίνετο` is too tall, so the marker must instead be placed over the `ι`.
 
-![Upsilon 1.1, 128v](http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/deepzoom/hmt/e3bifolio/v1/E3_128v_129r.tif&RGN=0.2470,0.4308,0.03317,0.02148&wID=250&CVT=JPEG) ![Image](http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/deepzoom/hmt/e3bifolio/v1/E3_130v_131r.tif&RGN=0.2648,0.7104,0.02282,0.01635&wID=250&CVT=JPEG "Upsilon 1.1, 130v")
+![Image](http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/deepzoom/hmt/vbbifolio/v1/vb_133v_134r.tif&RGN=0.5608,0.4968,0.04661,0.02155&wID=250&CVT=JPEG "Venetus B, 134r")
 
+![Image](http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/deepzoom/hmt/e3bifolio/v1/E3_130v_131r.tif&RGN=0.2648,0.7104,0.02282,0.01635&wID=250&CVT=JPEG "Upsilon 1.1, 130v")
 
+The letters `π` and `τ` offer themselves as attractive, flat surfaces to place the marker.
+
+![Upsilon 1.1, 128v](http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/deepzoom/hmt/e3bifolio/v1/E3_128v_129r.tif&RGN=0.2470,0.4308,0.03317,0.02148&wID=250&CVT=JPEG)
+
+(observation)
 
 ---
 
-Possibly meaningful:
+The above examples can be described as practical reasons for placing the marker somewhere, but we wanted to see whether placement could be determined by semantics or syntax as well. For example, we have below possibly meaningful examples of:
 
-![](http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/deepzoom/hmt/e3bifolio/v1/E3_129v_130r.tif&RGN=0.3065,0.4404,0.03252,0.02245&wID=250&CVT=JPEG "Upsilon 1.1, 129v")
+* A marker placed over the prefix of `παραφθαίησι` (semantics)
+* A marker placed over the optative morpheme `αι` in `νοστήσαιμεν` (semantics)
+* A marker placed over the end of a word at the end of a clause (syntax)
+
+![](http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/deepzoom/hmt/e3bifolio/v1/E3_131v_132r.tif&RGN=0.3540,0.4412,0.06144,0.02370&wID=250&CVT=JPEG "Upsilon 1.1, 131v")
 
 ![](http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/deepzoom/hmt/vbbifolio/v1/vb_134v_135r.tif&RGN=0.2378,0.3185,0.05637,0.02168&wID=250&CVT=JPEG "Venetus B, 134v")
 
-![](http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/deepzoom/hmt/e3bifolio/v1/E3_131v_132r.tif&RGN=0.3540,0.4412,0.06144,0.02370&wID=250&CVT=JPEG "Upsilon 1.1, 131v")
+![](http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/deepzoom/hmt/e3bifolio/v1/E3_129v_130r.tif&RGN=0.3065,0.4404,0.03252,0.02245&wID=250&CVT=JPEG "Upsilon 1.1, 129v")
+
+However, upon reading the scholia of these markers, we did not find any obvious correlation between their content and our interpretation of how the markers were placed. This is not to say that scholion markers are never placed according to semantics or syntax, but simply that it does not seem to be the case here.
 
 ### The Sign of the Five:
 

@@ -50,7 +50,7 @@ The first point highlights the optative mood of the verb, which would suggest th
 
 *...It is also good **to choose not one person,** for he would harm him, as while disregarding his safety, he would also shame the others, thus striking ambition among the best against one another. He did not criticize the meek, but he has permitted them silence without reproach...*
 
-This point is directly concerned with `τις ἀνὴρ`, and so the call for someone as yet unidentified to step up to the plate.
+This point is directly concerned with `τις ἀνὴρ`, and therefore Nestor's open call for any volunteer.
 
 **3.** The third point is not concerned with either `ἀνὴρ` or `πεπίθοιθ'` but instead specifically with the described persuasive agent:
 

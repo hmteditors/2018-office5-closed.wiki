@@ -116,7 +116,7 @@ To resolve the ambiguity it was necessary to take a look at the context and the 
 
 Τὸν παρστὰς ἀνέγειρε Γερήνιος ἱππότα Νέστωρ, λὰξ ποδὶ κινήσας, ὤτρθνέ τε νείκεσέ τ᾽ἄντην-
  
-Nestor, the horseman from Geros, woke him [Diomedes] after he stood next to him [Diom.], and he urged him [Diom] on with his foot, and he encouraged him and he quarreled/insulted him openly:
+*Nestor, the horseman from Geros, woke him [Diomedes] after he stood next to him [Diom.], and he urged him [Diom] on with his foot, and he encouraged him and he quarreled/insulted him openly:*
  
 The context of the passage is Nestor trying to wake up Diomedes, who lies upon the ground. Nestor uses his foot to urge Diomedes to get up. 
 

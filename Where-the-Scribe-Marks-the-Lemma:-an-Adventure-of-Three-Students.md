@@ -128,6 +128,7 @@ The context of the passage is Nestor trying to wake up Diomedes, who lies upon t
  
 Scholion “ε” gives an explanation for why Diomedes did not respond to Nestor and why Nestor used his foot to urge Diomedes on. It is interesting to see that in the scholion only the word `λὰξ` is used to indicate ‘with the foot’. This could be a clue that the marker should be placed on `λὰξ` and not on `ποδὶ`. 
 
+But this result/clue did not take away the ambiguity. Both `λὰξ` and `ποδὶ` mean the same thing. The words both indicate that the foot is used as the instrument to do a certain action. The only difference is that `λὰξ` is an adverb and `ποδὶ` a dativ of means.
 
 ---
 

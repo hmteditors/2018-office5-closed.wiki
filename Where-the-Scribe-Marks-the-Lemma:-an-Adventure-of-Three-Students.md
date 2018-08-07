@@ -106,7 +106,7 @@ However, upon reading the scholia of these markers, we did not find any obvious 
 
 ### The Sign of the Five:
 
-Upon further investigation, the folio 127v. in the Upsilon and 132v. in the Venetus B we found a similar case as our ἀνὴρ πεπίθοιθ', namely `λὰξ ποδὶ`. Here, it is ambiguous where the marker “ε” is placed. Is it placed over `λὰξ` or `ποδὶ`? The Upsilon puts the marker between the two words, while the Venetus B scribe chose to put the marker above the ‘ξ’.
+Upon further investigation, the folio 127v. in the Upsilon and 132v. in the Venetus B we found a similar case as our ἀνὴρ πεπίθοιθ', namely `λὰξ ποδὶ`. Here, it is ambiguous where the marker ε' is placed. Is it placed over `λὰξ` or `ποδὶ`? The Upsilon puts the marker between the two words, while the Venetus B scribe chose to put the marker above the `ξ`.
 
 ![Image](http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/deepzoom/hmt/e3bifolio/v1/E3_127v_128r.tif&RGN=0.3108,0.4376,0.04750,0.02508&wID=250&CVT=JPEG "Upsilon 1.1 127v, 10.158") ![Image](http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/deepzoom/hmt/vbbifolio/v1/vb_132v_133r.tif&RGN=0.2465,0.4493,0.04864,0.02710&wID=250&CVT=JPEG "Venetus B 132v, 10.158")
 
@@ -126,7 +126,7 @@ The context of the passage is Nestor trying to wake up Diomedes, who lies upon t
  
 *It is likely that because of the pains after a long day he [Diomedes] did not notice the one who speaks. Being made to stand up by the old man is pushy and annoying. And therefore he [Nestor] makes him [Diom.] stand **with his foot** while reproaching his carelessness.*
  
-Scholion “ε” gives an explanation for why Diomedes did not respond to Nestor and why Nestor used his foot to urge Diomedes on. It is interesting to see that in the scholion only the word `λὰξ` is used to indicate ‘with the foot’. This could be a clue that the marker should be placed on `λὰξ` and not on `ποδὶ`. 
+Scholion ε' gives an explanation for why Diomedes did not respond to Nestor and why Nestor used his foot to urge Diomedes on. It is interesting to see that in the scholion only the word `λὰξ` is used to indicate ‘with the foot’. This could be a clue that the marker should be placed on `λὰξ` and not on `ποδὶ`. 
 
 But this result/clue did not take away the ambiguity. Both `λὰξ` and `ποδὶ` mean the same thing. The words both indicate that the foot is used as the instrument to do a certain action. The only difference is that `λὰξ` is an adverb and `ποδὶ` a dativ of means.
 

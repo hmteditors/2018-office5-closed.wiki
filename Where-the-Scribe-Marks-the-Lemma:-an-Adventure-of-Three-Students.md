@@ -154,6 +154,8 @@ To make sure that the information in the scholion was correct we checked if the 
 
 Because the Venetus A refers to `λὰξ ποδὶ κινήσας` as a whole and because it is a formula it might even be better to consider not only `λὰξ` as the lemma of the fifth scholion on folio 217v., but the entire formula `λὰξ ποδὶ κινήσας`.
 
+![Image](http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/deepzoom/hmt/e3bifolio/v1/E3_127v_128r.tif&RGN=0.3100,0.4378,0.09574,0.02411&wID=250&CVT=JPEG "LEMMA Upsilon 1.1 127v, 10.158")![Image](http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/deepzoom/hmt/vbbifolio/v1/vb_132v_133r.tif&RGN=0.2465,0.4513,0.09451,0.02477&wID=250&CVT=JPEG "LEMMA Venetus B 132v, 10.158")
+
 ### Our last thoughts
 This investigation of where the scribe marks his lemmas made us feel like detectives. We felt like we were part of a Sherlock Holmes story. But we did not find resolute answers to our questions as Sherlock Holmes did and while most answers get resolved in a detective story our investigation led to more questions. 
  

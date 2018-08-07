@@ -165,32 +165,6 @@ What we also found is that a scribe sometimes does not want us to link a scholio
  
 So, while indexing the scholion markers we should keep in mind the tendencies and peculiarity of the scribe and we should ask ourselves every time: where does the scribe mark his lemmas? 
 
----
-
-[Scholion **ε'**](http://www.homermultitext.org/ict2/?urn=urn:cite2:hmt:e3bifolio.v1:E3_127v_128r@0.1937,0.4432,0.1041,0.1050&urn=urn:cite2:hmt:e3bifolio.v1:E3_127v_128r@0.1937,0.4432,0.1041,0.1050)
-
-It is likely that because of the pains after a long day he [Diomedes] did not notice the one who speaks. Being made to stand up by the old man is pushy and annoying. And therefore he [Nestor] makes him [Diom.] stand *with his foot* while reproaching his carelessness.
-
----
-
-[Venetus A Scholion: *λὰξ ποδὶ κινήσας*](http://www.homermultitext.org/ict2/index.html?urn=urn:cite2:hmt:vaimg.2017a:VA129RN_0301@0.5888,0.3382,0.2146,0.07220)
-
-Because [the formula] is transposed from here into the Odyssey on the bed of Peisistratus sleeping near Menelaus, for what reason thus with his foot and not with his hand : since indeed now he reasonably in this manner wakes one sleeping on the floor.
 
 
----
 
-
-*Odyssey* 15.43-45
-
-> ἡ μὲν ἄρ᾽ ὣς εἰποῦσ᾽ ἀπέβη πρὸς μακρὸν Ὄλυμπον,
->
-> αὐτὰρ ὁ Νεστορίδην ἐξ ἡδέος ὕπνου ἔγειρεν
->
-> **λὰξ ποδὶ κινήσας**,  καί μιν πρὸς μῦθον ἔειπεν:
-
-![Image](http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/deepzoom/hmt/e3bifolio/v1/E3_127v_128r.tif&RGN=0.3100,0.4378,0.09574,0.02411&wID=250&CVT=JPEG "LEMMA Upsilon 1.1 127v, 10.158")![Image](http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/deepzoom/hmt/vbbifolio/v1/vb_132v_133r.tif&RGN=0.2465,0.4513,0.09451,0.02477&wID=250&CVT=JPEG "LEMMA Venetus B 132v, 10.158")
-
----
-
-**Final Thoughts**

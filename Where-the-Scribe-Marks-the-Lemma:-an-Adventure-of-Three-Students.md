@@ -130,13 +130,13 @@ Scholion ε' gives an explanation for why Diomedes did not respond to Nestor and
 
 But this result/clue did not take away the ambiguity. Both `λὰξ` and `ποδὶ` mean the same thing. The words both indicate that the foot is used as the instrument to do a certain action. The only difference is that `λὰξ` is an adverb and `ποδὶ` a dativ of means.
 
-**[Venetus A Scholion](http://www.homermultitext.org/ict2/index.html?urn=urn:cite2:hmt:vaimg.2017a:VA129RN_0301@0.5888,0.3382,0.2146,0.07220)**
+**Venetus A**
 
 We decided to continue our investigation and we took a look at the Venetus A. This manuscript does not use scholion markers, but lemmas to connect scholia to the text. This alternative method might give us another perspective from which to judge our manuscripts. 
 
 There we found a scholion with the lemma `λὰξ ποδὶ κινήσας`. This discovery made us feel like we were on to something, but we tried to dampen our enthusiasm, because it was possible that the scholion did not refer to `λὰξ ποδὶ κινήσας`. Ιt was possible that the Venetus A scribe chose to cite the first words of the line to indicate to which line the scholion belongs instead of the words to which it belongs. It was necessary to read the scholion to figure out where to scholion refers to. 
 
-**[λὰξ ποδὶ κινήσας](http://www.homermultitext.org/ict2/index.html?urn=urn:cite2:hmt:vaimg.2017a:VA129RN_0301@0.5888,0.3382,0.2146,0.07220)****
+**[λὰξ ποδὶ κινήσας](http://www.homermultitext.org/ict2/index.html?urn=urn:cite2:hmt:vaimg.2017a:VA129RN_0301@0.5888,0.3382,0.2146,0.07220)**
 
 ὅτι ἐντεῦθεν εἰς τὴν Ὀδύσσειαν μετάκειται ἐπὶ τοῦ Πεισιστράτου κλινιδίου καθεύδοντός [πα]ῥα Μενελάῳ προς τὶ οὖν ποδὶ ἀλλ' οὐχὶ τῇ χειρί : νῦν μὲν γὰρ εἰκότως τῆς γῆς κοιμώμενον οὕτως ἐγείρει ⁑
 

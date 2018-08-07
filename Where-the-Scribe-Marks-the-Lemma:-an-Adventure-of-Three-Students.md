@@ -153,6 +153,7 @@ To make sure that the information in the scholion was correct we checked if the 
 *After he had urged him on with his foot, he also told him this story:*
 
 Because the Venetus A refers to `λὰξ ποδὶ κινήσας` as a whole and because it is a formula it might even be better to consider not only `λὰξ` as the lemma of the fifth scholion on folio 217v., but the entire formula `λὰξ ποδὶ κινήσας`.
+
 ---
 
 [Scholion **ε'**](http://www.homermultitext.org/ict2/?urn=urn:cite2:hmt:e3bifolio.v1:E3_127v_128r@0.1937,0.4432,0.1041,0.1050&urn=urn:cite2:hmt:e3bifolio.v1:E3_127v_128r@0.1937,0.4432,0.1041,0.1050)

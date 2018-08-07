@@ -154,6 +154,15 @@ To make sure that the information in the scholion was correct we checked if the 
 
 Because the Venetus A refers to `λὰξ ποδὶ κινήσας` as a whole and because it is a formula it might even be better to consider not only `λὰξ` as the lemma of the fifth scholion on folio 217v., but the entire formula `λὰξ ποδὶ κινήσας`.
 
+###Our last thoughts
+This investigation of where the scribe marks his lemmas made us feel like detectives. We felt like we were part of a Sherlock Holmes story. But we did not find resolute answers to our questions as Sherlock Holmes did and while most answers get resolved in a detective story our investigation led to more questions. 
+ 
+What we can see is that there are certain tendencies, but no strict rules for where the scribe places his scholion markers. This means that we still do not know why a scribe places a scholion marker on a specific place when he does not follow the tendency. It is unclear if the scribe puts emphasis on a certain part of a word or why the scribe places a marker at the end of the word when there is a punctuation mark. This needs more investigation.
+ 
+What we also found is that a scribe sometimes does not want us to link a scholion marker to one specific word. It is necessary to read the context and the scholion itself to find out if the scholion is just about one word or might refer to a formula or a line. 
+ 
+So, while indexing the scholion markers we should keep in mind the tendencies and peculiarity of the scribe and we should ask ourselves every time: where does the scribe mark his lemmas? 
+
 ---
 
 [Scholion **ε'**](http://www.homermultitext.org/ict2/?urn=urn:cite2:hmt:e3bifolio.v1:E3_127v_128r@0.1937,0.4432,0.1041,0.1050&urn=urn:cite2:hmt:e3bifolio.v1:E3_127v_128r@0.1937,0.4432,0.1041,0.1050)

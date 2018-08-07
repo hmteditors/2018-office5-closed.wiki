@@ -106,13 +106,14 @@ However, upon reading the scholia of these markers, we did not find any obvious 
 
 ### The Sign of the Five:
 
-Upon further investigation, the folio 127v. in the Upsilon and 132v. in the Venetus B we found a similar case as our ἀνὴρ πεπίθοιθ', namely λὰξ ποδὶ. Here, it is ambiguous where the marker “ε” is placed. Is it placed over λὰξ or ποδὶ? The Upsilon puts the marker between the two words, while the Venetus B scribe chose to put the marker above the ‘ξ’.
+Upon further investigation, the folio 127v. in the Upsilon and 132v. in the Venetus B we found a similar case as our ἀνὴρ πεπίθοιθ', namely `λὰξ ποδὶ`. Here, it is ambiguous where the marker “ε” is placed. Is it placed over `λὰξ` or `ποδὶ`? The Upsilon puts the marker between the two words, while the Venetus B scribe chose to put the marker above the ‘ξ’.
 
 ![Image](http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/deepzoom/hmt/e3bifolio/v1/E3_127v_128r.tif&RGN=0.3108,0.4376,0.04750,0.02508&wID=250&CVT=JPEG "Upsilon 1.1 127v, 10.158") ![Image](http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/deepzoom/hmt/vbbifolio/v1/vb_132v_133r.tif&RGN=0.2465,0.4493,0.04864,0.02710&wID=250&CVT=JPEG "Venetus B 132v, 10.158")
 
 To resolve the ambiguity it was necessary to take a look at the context and the scholion itself. 
 
 **Iliad 10.157-10.158**
+
 Τὸν παρστὰς ἀνέγειρε Γερήνιος ἱππότα Νέστωρ, λὰξ ποδὶ κινήσας, ὤτρθνέ τε νείκεσέ τ᾽ἄντην-
  
 Nestor, the horseman from Geros, woke him [Diomedes] after he stood next to him [Diom.], and he urged him [Diom] on with his foot, and he encouraged him and he quarreled/insulted him openly:

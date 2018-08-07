@@ -136,7 +136,7 @@ We decided to continue our investigation and we took a look at the Venetus A. Th
 
 There we found a scholion with the lemma `λὰξ ποδὶ κινήσας`. This discovery made us feel like we were on to something, but we tried to dampen our enthusiasm, because it was possible that the scholion did not refer to `λὰξ ποδὶ κινήσας`. Ιt was possible that the Venetus A scribe chose to cite the first words of the line to indicate to which line the scholion belongs instead of the words to which it belongs. It was necessary to read the scholion to figure out where to scholion refers to. 
 
-**λὰξ ποδὶ κινήσας**
+**[λὰξ ποδὶ κινήσας](http://www.homermultitext.org/ict2/index.html?urn=urn:cite2:hmt:vaimg.2017a:VA129RN_0301@0.5888,0.3382,0.2146,0.07220)****
 
 ὅτι ἐντεῦθεν εἰς τὴν Ὀδύσσειαν μετάκειται ἐπὶ τοῦ Πεισιστράτου κλινιδίου καθεύδοντός [πα]ῥα Μενελάῳ προς τὶ οὖν ποδὶ ἀλλ' οὐχὶ τῇ χειρί : νῦν μὲν γὰρ εἰκότως τῆς γῆς κοιμώμενον οὕτως ἐγείρει ⁑
 
@@ -164,7 +164,6 @@ What we can see is that there are certain tendencies, but no strict rules for wh
 What we also found is that a scribe sometimes does not want us to link a scholion marker to one specific word. It is necessary to read the context and the scholion itself to find out if the scholion is just about one word or might refer to a formula or a line. 
  
 So, while indexing the scholion markers we should keep in mind the tendencies and peculiarity of the scribe and we should ask ourselves every time: where does the scribe mark his lemmas? 
-
 
 
 

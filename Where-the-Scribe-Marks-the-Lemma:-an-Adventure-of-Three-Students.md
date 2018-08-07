@@ -136,6 +136,13 @@ We decided to continue our investigation and we took a look at the Venetus A. Th
 
 There we found a scholion with the lemma `λὰξ ποδὶ κινήσας`. This discovery made us feel like we were on to something, but we tried to dampen our enthusiasm, because it was possible that the scholion did not refer to `λὰξ ποδὶ κινήσας`. Ιt was possible that the Venetus A scribe chose to cite the first words of the line to indicate to which line the scholion belongs instead of the words to which it belongs. It was necessary to read the scholion to figure out where to scholion refers to. 
 
+**λὰξ ποδὶ κινήσας**
+
+ὅτι ἐντεῦθεν εἰς τὴν Ὀδύσσειαν μετάκειται ἐπὶ τοῦ Πεισιστράτου κλινιδίου καθεύδοντός [πα]ῥα Μενελάῳ προς τὶ οὖν ποδὶ ἀλλ' οὐχὶ τῇ χειρί : νῦν μὲν γὰρ εἰκότως τῆς γῆς κοιμώμενον οὕτως ἐγείρει ⁑
+
+*Because [the formula] is transposed from here into the Odyssey on the bed of Peisistratus sleeping near Menelaus, for what reason thus with his foot and not with his hand: since indeed now he reasonably in this manner wakes one sleeping on the floor.*
+
+
 
 
 ---

@@ -130,7 +130,7 @@ Scholion “ε” gives an explanation for why Diomedes did not respond to Nesto
 
 But this result/clue did not take away the ambiguity. Both `λὰξ` and `ποδὶ` mean the same thing. The words both indicate that the foot is used as the instrument to do a certain action. The only difference is that `λὰξ` is an adverb and `ποδὶ` a dativ of means.
 
-** Venetus A**
+**Venetus A**
 
 We decided to continue our investigation and we took a look at the Venetus A. This manuscript does not use scholion markers, but lemmas to connect scholia to the text. This alternative method might give us another perspective from which to judge our manuscripts. 
 

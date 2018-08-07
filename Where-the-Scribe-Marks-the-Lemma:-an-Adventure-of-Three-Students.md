@@ -120,7 +120,7 @@ To resolve the ambiguity it was necessary to take a look at the context and the 
  
 The context of the passage is Nestor trying to wake up Diomedes, who lies upon the ground. Nestor uses his foot to urge Diomedes to get up. 
 
-[Scholion **ε'**](http://www.homermultitext.org/ict2/?urn=urn:cite2:hmt:e3bifolio.v1:E3_127v_128r@0.1937,0.4432,0.1041,0.1050&urn=urn:cite2:hmt:e3bifolio.v1:E3_127v_128r@0.1937,0.4432,0.1041,0.1050)
+**[Scholion **ε'**](http://www.homermultitext.org/ict2/?urn=urn:cite2:hmt:e3bifolio.v1:E3_127v_128r@0.1937,0.4432,0.1041,0.1050&urn=urn:cite2:hmt:e3bifolio.v1:E3_127v_128r@0.1937,0.4432,0.1041,0.1050)**
 
 Εἱκος αὐτὸν διὰ τοὺς μεθ᾽ ἡμέραν κόπους. Οὐκ αἰστάνεσθαι φηνούντα- δυσωπήτικον δὲ τὸ ὑποτοῦ γέροντος ἀνίστασθαι - διὸ καὶ λὰξ αὐτὸν ἀνίστησι τὴν ἀπρονοησίαν ὀνειδίζων⁑
  

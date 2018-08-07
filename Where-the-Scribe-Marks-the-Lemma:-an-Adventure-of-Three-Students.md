@@ -122,9 +122,9 @@ The context of the passage is Nestor trying to wake up Diomedes, who lies upon t
 
 **[Scholion **ε'**](http://www.homermultitext.org/ict2/?urn=urn:cite2:hmt:e3bifolio.v1:E3_127v_128r@0.1937,0.4432,0.1041,0.1050&urn=urn:cite2:hmt:e3bifolio.v1:E3_127v_128r@0.1937,0.4432,0.1041,0.1050)**
 
-Εἱκος αὐτὸν διὰ τοὺς μεθ᾽ ἡμέραν κόπους. Οὐκ αἰστάνεσθαι φηνούντα- δυσωπήτικον δὲ τὸ ὑποτοῦ γέροντος ἀνίστασθαι - διὸ καὶ λὰξ αὐτὸν ἀνίστησι τὴν ἀπρονοησίαν ὀνειδίζων⁑
+Εἱκος αὐτὸν διὰ τοὺς μεθ᾽ ἡμέραν κόπους. Οὐκ αἰστάνεσθαι φηνούντα- δυσωπήτικον δὲ τὸ ὑποτοῦ γέροντος ἀνίστασθαι - διὸ καὶ **λὰξ** αὐτὸν ἀνίστησι τὴν ἀπρονοησίαν ὀνειδίζων⁑
  
-*It is likely that because of the pains after a long day he [Diomedes] did not notice the one who speaks. Being made to stand up by the old man is pushy and annoying. And therefore he [Nestor] makes him [Diom.] stand with his foot while reproaching his carelessness.*
+*It is likely that because of the pains after a long day he [Diomedes] did not notice the one who speaks. Being made to stand up by the old man is pushy and annoying. And therefore he [Nestor] makes him [Diom.] stand **with his foot** while reproaching his carelessness.*
  
 Scholion “ε” gives an explanation for why Diomedes did not respond to Nestor and why Nestor used his foot to urge Diomedes on. It is interesting to see that in the scholion only the word `λὰξ` is used to indicate ‘with the foot’. This could be a clue that the marker should be placed on `λὰξ` and not on `ποδὶ`. 
 

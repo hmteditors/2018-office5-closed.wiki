@@ -142,9 +142,17 @@ There we found a scholion with the lemma `λὰξ ποδὶ κινήσας`. Thi
 
 *Because [the formula] is transposed from here into the Odyssey on the bed of Peisistratus sleeping near Menelaus, for what reason thus with his foot and not with his hand: since indeed now he reasonably in this manner wakes one sleeping on the floor.*
 
+The scholion is clearly about the phrase `λὰξ ποδὶ κινήσας`. It mentions that the formula is correctly used in the Iliad and is supposed to be there. But according to the scholion the same formula is also used in the Odyssey when Telemachus is waking up Peisistratus, the son of Nestor, who is lying on a bench. In this situation it is not very logical to wake up somebody who lies upon a bench with your foot. The foot has to be lifted to do that. 
 
+To make sure that the information in the scholion was correct we checked if the formula was in the Odyssey and found that it was. 
 
+**Odyssey 15.45**
 
+λὰξ ποδὶ κινήσας,  καί μιν πρὸς μῦθον ἔειπεν-
+ 
+*After he had urged him on with his foot, he also told him this story:*
+
+Because the Venetus A refers to `λὰξ ποδὶ κινήσας` as a whole and because it is a formula it might even be better to consider not only `λὰξ` as the lemma of the fifth scholion on folio 217v., but the entire formula `λὰξ ποδὶ κινήσας`.
 ---
 
 [Scholion **ε'**](http://www.homermultitext.org/ict2/?urn=urn:cite2:hmt:e3bifolio.v1:E3_127v_128r@0.1937,0.4432,0.1041,0.1050&urn=urn:cite2:hmt:e3bifolio.v1:E3_127v_128r@0.1937,0.4432,0.1041,0.1050)

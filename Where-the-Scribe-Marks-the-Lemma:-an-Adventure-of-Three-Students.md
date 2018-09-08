@@ -79,9 +79,9 @@ Under this new possibility, what choices does the scribe make when marking a lem
 
 ---
 
-Sussing out conventions that might determine scholion marker placement, we looked through some other folios in the two manuscripts. Here are some of the observations we found:
+Sussing out conventions that might determine scholion marker placement, we looked through some other folios in the two manuscripts, keeping our range comparative between Upsilon 1.1, 127v-129v and Venetus B, 132v-134v.
 
-**Across folios:**  Upsilon 1.1, 127v-129v, Venetus B, 132v-134v
+We found a few conventions that follow a certain amount of intuition when it comes to the manuscripts. The examples below are not exhaustive data, but selected, succinct illustrations of the conventions that emerged. 
 
 ![Venetus B, 134r](http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/deepzoom/hmt/e3bifolio/v1/E3_128v_129r.tif&RGN=0.3758,0.3115,0.04961,0.02065&wID=250&CVT=JPEG "Upsilon 1.1, 128v")
 
@@ -91,15 +91,17 @@ The marker tends toward the left of its referent. Here, the `δ` in `διεφα�
 
 ![Image](http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/deepzoom/hmt/e3bifolio/v1/E3_130v_131r.tif&RGN=0.2648,0.7104,0.02282,0.01635&wID=250&CVT=JPEG "Upsilon 1.1, 130v")
 
-The letters `π` and `τ` offer themselves as attractive, flat surfaces to place the marker.
+The letters `π` and `τ` offer themselves as attractive, flat surfaces to place the marker. Placement of the marker over such letters reduces the competition for precious space on the folio, and maintains the reader-friendly symbiosis between clarity of the main-line text and the superimposed scholion markers.
 
 ![Upsilon 1.1, 128v](http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/deepzoom/hmt/e3bifolio/v1/E3_128v_129r.tif&RGN=0.2470,0.4308,0.03317,0.02148&wID=250&CVT=JPEG)
 
-(observation)
+The letters of marked word are shoved apart to make space for the scholion marker. This suggests 
 
 ---
 
-The above examples can be described as practical reasons for placing the marker somewhere, but we wanted to see whether placement could be determined by semantics or syntax as well. For example, we have below possibly meaningful examples of:
+The examples above illustrate a general and intuitive praxis for placing the scholion marker, but we also found a few counterpoints that suggested that the placement could reflect semantic, as well as pragmatic concerns.
+
+wanted to see whether placement could be determined by semantics or syntax as well. For example, we have below possibly meaningful examples of:
 
 * A marker placed over the prefix of `παραφθαίησι` (semantics)
 * A marker placed over the optative morpheme `αι` in `νοστήσαιμεν` (semantics)
@@ -175,4 +177,3 @@ What we can see is that there are certain tendencies, but no strict rules for wh
 What we also found is that a scribe sometimes does not want us to link a scholion marker to one specific word. It is necessary to read the context and the scholion itself to find out if the scholion is just about one word or might refer to a formula or a line. 
  
 So, while indexing the scholion markers we should keep in mind the tendencies and peculiarity of the scribe and we should ask ourselves every time: where does the scribe mark his lemmas? 
-

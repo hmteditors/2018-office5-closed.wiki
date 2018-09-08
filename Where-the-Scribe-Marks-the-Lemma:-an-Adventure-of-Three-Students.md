@@ -6,7 +6,7 @@ How should we index this scholion marker? Does this **γ'** "belong" to `ἀν�
 
 ![](http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/deepzoom/hmt/e3bifolio/v1/E3_128v_129r.tif&RGN=0.3413,0.3965,0.06929,0.01982&wID=250&CVT=JPEG "Upsilon 1.1, line 10.204") ![Image](http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/deepzoom/hmt/vbbifolio/v1/vb_133v_134r.tif&RGN=0.3359,0.4052,0.07996,0.02640&wID=250&CVT=JPEG "Venetus B, line 10.204")
 
-When we learned to index scholion markers, we silently accepted that each marker could only tag itself to a one-word referent. This is reflected in the image citation that we grab and how we end the URNs, both of which pair each scholion marker to a one-word referent.
+When we learned to index scholion markers, we simply accepted that each marker could only tag itself to a one-word referent. This is reflected in the image citation that we grab and how we end the URNs, both of which pair each scholion marker to a one-word referent.
 
 However, while the marker is placed above `πεπίθοιθ'` in the Upsilon manuscript, it seems rather to be placed over `ἀνὴρ` in the Venetus B. This is the case even though the referenced scholia in both manuscripts are the same.
 

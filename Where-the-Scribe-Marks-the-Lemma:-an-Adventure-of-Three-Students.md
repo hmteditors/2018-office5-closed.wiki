@@ -18,11 +18,12 @@ we are unable to precisely account for this conflict between the Upsilon manuscr
 
 ---
 
-**At first,** we explored possibilities still subscribing to a binary interpretation (i.e. that the scholion marker could only belong to either `ἀνὴρ` or `πεπίθοιθ'`). This approach required "correcting" one of the scribes. Starting out, we (somewhat arbitrarily) decided to use the Upsilon manuscript as the basis, against which we compared the Venetus B. Thus, we accepted that the marker in the Upsilon manuscript is over `πεπίθοιθ'`. We still needed to think about identifying conventions for scholion marker placement if we were going to back up a judgment one way or the other, but this starting point allowed us to run through the potential cases.
+**At first,** we explored possibilities still subscribing to a binary interpretation (i.e. that the scholion marker could only belong to either `ἀνὴρ` or `πεπίθοιθ'`). This approach would ultimately require "correcting" one of the scribes of our two manuscripts. Starting out, we used the Upsilon manuscript as the basis of comparison, looking at how Venetus B "diverged" (Upsilon 1.1 is, by group consensus, cuter). We accepted that the marker in the Upsilon manuscript is over `πεπίθοιθ'`, but we still needed to think about identifying conventions for scholion marker placement if we were going to determine what would inform a correct placement, but this starting point allowed us to run through the possibilities.
 
-Among the implicit assumptions in our work is that the two manuscripts descend from a common ancestor, whose scholia and markers dictate the structure of the Venetus B and Upsilon 1.1. Since the scholia attributed to this mark are identical in both manuscripts, we should approach them as copies of a single earlier scholion, and the ancestral manuscript should give us a "definite answer" for which word we can tag as the lemma.
+Among the implicit assumptions in our work is that the two manuscripts descend from a common ancestor, whose scholia and markers dictate the structure of the Venetus B and Upsilon 1.1. Since the scholia attributed to this mark are identical in both manuscripts, we should approach them as copies of a single earlier scholion, and the ancestral manuscript should give us a definite answer for which word we can tag as the lemma in our digital editing practice. 
 
-The first possibility is that the convention is to place the marker over the beginning of its referent, but the Venetus B scribe has placed his marker sloppily over the end of `ἀνὴρ`, creating ambiguity. Second, if placing the marker over the end of its referent is perfectly in order, as the Venetus B scribe does for `ἀνὴρ`, the scribe of the Upsilon manuscript has disorderly placed his over the beginning of `πεπίθοιθ'`. Third, it could be the case that the correct tagged word is `πεπίθοιθ'`, but both scribes have placed the marker too far to the left, making it ambiguous. To glean the correct tag, we needed to understand the content of the scholion itself.
+
+**The first** possibility is that the convention is to place the marker over the beginning of its referent, but the Venetus B scribe has placed his marker sloppily over the end of `ἀνὴρ`, creating ambiguity. **Second**, if placing the marker over the end of its referent is perfectly in order, as the Venetus B scribe does for `ἀνὴρ`, the scribe of the Upsilon manuscript has disorderly placed his over the beginning of `πεπίθοιθ'`. **Third**, it could be the case that the correct tagged word is `πεπίθοιθ'`, but both scribes have placed the marker too far to the left, making it ambiguous. To glean the correct tag, we needed to understand the content of the scholion itself.
 
 
 ### The Greek Interpreter
@@ -166,6 +167,5 @@ What we can see is that there are certain tendencies, but no strict rules for wh
 What we also found is that a scribe sometimes does not want us to link a scholion marker to one specific word. It is necessary to read the context and the scholion itself to find out if the scholion is just about one word or might refer to a formula or a line. 
  
 So, while indexing the scholion markers we should keep in mind the tendencies and peculiarity of the scribe and we should ask ourselves every time: where does the scribe mark his lemmas? 
-
 
 

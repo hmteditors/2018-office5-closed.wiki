@@ -20,14 +20,24 @@ we are unable to precisely account for this conflict between the Upsilon manuscr
 
 **At first,** we explored possibilities still subscribing to a binary interpretation (i.e. that the scholion marker could only belong to either `ἀνὴρ` or `πεπίθοιθ'`). This approach would ultimately require "correcting" one of the scribes of our two manuscripts. Starting out, we used the Upsilon manuscript as the basis of comparison, looking at how Venetus B "diverged" (Upsilon 1.1 is, by group consensus, cuter). We accepted that the marker in the Upsilon manuscript is over `πεπίθοιθ'`, but we still needed to think about identifying conventions for scholion marker placement if we were going to determine what would inform a correct placement, but this starting point allowed us to run through the possibilities.
 
-Among the implicit assumptions in our work is that the two manuscripts descend from a common ancestor, whose scholia and markers dictate the structure of the Venetus B and Upsilon 1.1. Since the scholia attributed to this mark are identical in both manuscripts, we should approach them as copies of a single earlier scholion, and the ancestral manuscript should give us a definite answer for which word we can tag as the lemma in our digital editing practice. 
+Among the implicit assumptions in our work is that the two manuscripts descend from a common ancestor, whose scholia and markers dictate the structure of the Venetus B and Upsilon 1.1. Since the scholia attributed to this mark are identical in both manuscripts, we should approach them as copies of a single earlier scholion, and the ancestral manuscript is interpolated by extracting the correct lemmata from its descendants through our digital editing practice. 
 
+---
 
-**The first** possibility is that the convention is to place the marker over the beginning of its referent, but the Venetus B scribe has placed his marker sloppily over the end of `ἀνὴρ`, creating ambiguity. **Second**, if placing the marker over the end of its referent is perfectly in order, as the Venetus B scribe does for `ἀνὴρ`, the scribe of the Upsilon manuscript has disorderly placed his over the beginning of `πεπίθοιθ'`. **Third**, it could be the case that the correct tagged word is `πεπίθοιθ'`, but both scribes have placed the marker too far to the left, making it ambiguous. To glean the correct tag, we needed to understand the content of the scholion itself.
+At this stage, three possibilities could describe the disparity across the two manuscripts in the case of our pesky **γ'**:
+
+1. The convention is to place the marker over the beginning of its referent, but the Venetus B scribe has placed his marker sloppily over the end of `ἀνὴρ`, creating ambiguity. 
+
+2. If placing the marker over the end of its referent is perfectly in order, as the Venetus B scribe does for `ἀνὴρ`, the scribe of the Upsilon manuscript has placed his out of order over the beginning of `πεπίθοιθ'`. 
+
+3. It could be the case that the correct tagged word is `πεπίθοιθ'`, but both scribes have placed the marker too far to the left, making it ambiguous. 
+
+With these three possibilities in mind, we need to look to the content of the scholion itself to determine what makes the most sense for our edition.
 
 
 ### The Greek Interpreter
-The first step, of course, is to take a look at the Iliadic context:  Nestor's address, 10.204-10.206. The Greeks have just been rousted from sleep for a midnight assembly, and Nestor proposes a night raid of the enemy camps.
+
+The first step, as always, is to take a look at the Iliadic context:  Nestor's address, 10.204-10.206. The Greeks have just been rousted from sleep for a midnight assembly, and Nestor proposes a night raid of the enemy camps.
 
 [![*Iliad* 10.204-10.206](http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/deepzoom/hmt/e3bifolio/v1/E3_128v_129r.tif&RGN=0.2472,0.3970,0.2046,0.05432&wID=5000&CVT=JPEG)](http://www.homermultitext.org/ict2/?urn=urn:cite2:hmt:e3bifolio.v1:E3_128v_129r)
 
@@ -38,7 +48,7 @@ Trojans, if he might seize one of the enemies straying [between the camps]"*
 
 ### Three Garridebs
 When we turned from here to the lengthy
-[Scholion **γ'**](http://www.homermultitext.org/ict2/?urn=urn:cite2:hmt:e3bifolio.v1:E3_128v_129r@0.1305,0.2361,0.1111,0.2938), we found that the scholion couldn't be pinned down to one simple point. Instead, it compacts three different points, all explaining why Nestor presents his plan in the manner that he does.
+[Scholion **γ'**](http://www.homermultitext.org/ict2/?urn=urn:cite2:hmt:e3bifolio.v1:E3_128v_129r@0.1305,0.2361,0.1111,0.2938), we found that the scholion is irreducible to a single point. Instead, it compacts three different points, all explaining why Nestor presents his plan in the manner that he does.
 
 **1.** The scholiast first remarks on Nestor's unassuming address
 
@@ -59,25 +69,23 @@ This point is concerned with Nestor's open call for any volunteer, expressed in 
 
 This third point is interested in Nestor's deference to a man's own courage, instead of dogged loyalty to Nestor's directive. This point is focused on the phrase `εᾧ αὐτοῦ θυμῷ τολμήεντι`.
 
-
-The scholion doesn't offer a satisfying resolution to the question of which word is being tagged by the marker as a lemma. The persisting ambiguity, clearly not simply the fault of a sloppy scribe, seemed to contradict what we had seen so far in the specificity and clarity of scholion markers. It is not uncommon within the Upsilon 1.1 and Venetus B to see two scholion markers in one line, recording wholly different observations, hinging on different focal words. 
-How, in opposition to clear, precise convention, had such imprecision manifested with our scholion marker?
+The scholion does not offer a satisfying resolution to the question of which word is being tagged by the marker as a lemma. The persisting ambiguity, clearly not simply the fault of a sloppy scribe, seemed to contradict what we had seen so far in the specificity and clarity of scholion markers. It is not uncommon within the Upsilon 1.1 and Venetus B to see two scholion markers in one line, recording wholly different observations, hinging on different focal words. How, in opposition to a clear, exacting convention, had such imprecision manifested with our scholion marker?
 
 Perhaps we made a mistake by conflating ambiguity with imprecision. When one of our team members challenged this assumption, we were able to formulate a **new possibility:**
 
-* the scribe makes the marker ambiguous on purpose - a one-word lemma is not necessarily the most precise way of compacting complex observations about the text.
+4. the scribe makes the marker ambiguous on purpose - a one-word lemma is not necessarily the most precise way of compacting complex observations about the text.
 
 Under this new possibility, what choices does the scribe make when marking a lemma?
 
 ---
 
-To get a sense for whether conventions exist for determining scholion marker placement, we looked through some other foilos in the two manuscripts. Here are some of the observations we found:
+Sussing out conventions that might determine scholion marker placement, we looked through some other folios in the two manuscripts. Here are some of the observations we found:
 
 **Across folios:**  Upsilon 1.1, 127v-129v, Venetus B, 132v-134v
 
 ![Venetus B, 134r](http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/deepzoom/hmt/e3bifolio/v1/E3_128v_129r.tif&RGN=0.3758,0.3115,0.04961,0.02065&wID=250&CVT=JPEG "Upsilon 1.1, 128v")
 
-The marker is placed as far left within a word as possible. Here, the `δ` in `διεφαίνετο` is too tall, so the marker must instead be placed over the `ι`.
+The marker tends toward the left of its referent. Here, the `δ` in `διεφαίνετο` is too tall, so the marker must instead be placed over the `ι`.
 
 ![Image](http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/deepzoom/hmt/vbbifolio/v1/vb_133v_134r.tif&RGN=0.5608,0.4968,0.04661,0.02155&wID=250&CVT=JPEG "Venetus B, 134r")
 
@@ -167,5 +175,4 @@ What we can see is that there are certain tendencies, but no strict rules for wh
 What we also found is that a scribe sometimes does not want us to link a scholion marker to one specific word. It is necessary to read the context and the scholion itself to find out if the scholion is just about one word or might refer to a formula or a line. 
  
 So, while indexing the scholion markers we should keep in mind the tendencies and peculiarity of the scribe and we should ask ourselves every time: where does the scribe mark his lemmas? 
-
 

@@ -47,8 +47,7 @@ Trojans, if he might seize one of the enemies straying [between the camps]"*
 
 
 ### Three Garridebs
-When we turned from here to the lengthy
-[Scholion **γ'**](http://www.homermultitext.org/ict2/?urn=urn:cite2:hmt:e3bifolio.v1:E3_128v_129r@0.1305,0.2361,0.1111,0.2938), we found that the scholion is irreducible to a single point. Instead, it compacts three different points, all explaining why Nestor presents his plan in the manner that he does.
+Once we had our bearings in the Iliad, we turned to the actual content of [Scholion **γ'**](http://www.homermultitext.org/ict2/?urn=urn:cite2:hmt:e3bifolio.v1:E3_128v_129r@0.1305,0.2361,0.1111,0.2938), where we found that the scholion is irreducible to a single point. Instead, it compacts three different points, all explaining why Nestor presents his plan in the manner that he does.
 
 **1.** The scholiast first remarks on Nestor's unassuming address
 
@@ -95,13 +94,13 @@ The letters `π` and `τ` offer themselves as attractive, flat surfaces to place
 
 ![Upsilon 1.1, 128v](http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/deepzoom/hmt/e3bifolio/v1/E3_128v_129r.tif&RGN=0.2470,0.4308,0.03317,0.02148&wID=250&CVT=JPEG)
 
-The letters of marked word are shoved apart to make space for the scholion marker. This suggests 
+Here, placement of the marker suggests that the marker is inscribed as an embedded component of the line. The scribe analyses the correct position, and adjusts his transcription of the main text to create space for the marker. The marker is reproduced carefully - forcefully - in its correct position, as with any letter of the main text.
 
 ---
 
-The examples above illustrate a general and intuitive praxis for placing the scholion marker, but we also found a few counterpoints that suggested that the placement could reflect semantic, as well as pragmatic concerns.
+The examples above illustrate a general and intuitive praxis for placing the scholion marker. Broad - and flexible! - conventions coincide with practicality for left-to-right reading, the compilation and "canonization" of scholia, and ease of identifying and reproducing visual formatting. Once we had a sense of the fluid conventional praxis, we were able to look for markers defying the tendencies we had found. We were comfortable enough to say that the conventions were both 1) broadly upheld and 2) intuitively practical. Marker placement was evidently not arbitrary nor without consequence for how the main text and scholia can be read. 
 
-wanted to see whether placement could be determined by semantics or syntax as well. For example, we have below possibly meaningful examples of:
+We became curious as to whether a marker placed unconventionally could configure a more complex relationship between its signified scholion and the main text. We combed our range for conspicuous examples, and conjectured some ways that they might specify particular kinds of interest:
 
 * A marker placed over the prefix of `παραφθαίησι` (semantics)
 * A marker placed over the optative morpheme `αι` in `νοστήσαιμεν` (semantics)
@@ -170,6 +169,9 @@ Because the Venetus A refers to `λὰξ ποδὶ κινήσας` as a whole an
 ---
 
 ### Our last thoughts
+
+Obviously, this research project is not exhaustive
+
 This investigation of where the scribe marks his lemmas made us feel like detectives. We felt like we were part of a Sherlock Holmes story. But we did not find resolute answers to our questions as Sherlock Holmes did and while most answers get resolved in a detective story our investigation led to more questions. 
  
 What we can see is that there are certain tendencies, but no strict rules for where the scribe places his scholion markers. This means that we still do not know why a scribe places a scholion marker on a specific place when he does not follow the tendency. It is unclear if the scribe puts emphasis on a certain part of a word or why the scribe places a marker at the end of the word when there is a punctuation mark. This needs more investigation.

@@ -102,17 +102,22 @@ The examples above illustrate a general and intuitive praxis for placing the sch
 
 We became curious as to whether a marker placed unconventionally could configure a more complex relationship between its signified scholion and the main text. We combed our range for conspicuous examples, and conjectured some ways that they might specify particular kinds of interest:
 
-* A marker placed over the prefix of `παραφθαίησι` (semantics)
-* A marker placed over the optative morpheme `αι` in `νοστήσαιμεν` (semantics)
-* A marker placed over the end of a word at the end of a clause (syntax)
 
-![](http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/deepzoom/hmt/e3bifolio/v1/E3_131v_132r.tif&RGN=0.3540,0.4412,0.06144,0.02370&wID=250&CVT=JPEG "Upsilon 1.1, 131v")
+* A marker placed over the optative morpheme `αι` in `νοστήσαιμεν` (semantics)
 
 ![](http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/deepzoom/hmt/vbbifolio/v1/vb_134v_135r.tif&RGN=0.2378,0.3185,0.05637,0.02168&wID=250&CVT=JPEG "Venetus B, 134v")
 
+* A marker placed over the end of a word at the end of a clause (syntax)
+
 ![](http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/deepzoom/hmt/e3bifolio/v1/E3_129v_130r.tif&RGN=0.3065,0.4404,0.03252,0.02245&wID=250&CVT=JPEG "Upsilon 1.1, 129v")
 
-However, upon reading the scholia of these markers, we did not find any obvious correlation between their content and our interpretation of how the markers were placed. This is not to say that scholion markers are never placed according to semantics or syntax, but simply that it does not seem to be the case here.
+
+* A marker placed over the prefix of `παραφθαίησι` (semantics)
+
+![](http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/deepzoom/hmt/e3bifolio/v1/E3_131v_132r.tif&RGN=0.3540,0.4412,0.06144,0.02370&wID=250&CVT=JPEG "Upsilon 1.1, 131v")
+
+
+When we read the scholia for each of these examples, we did not find anything to support our conjectures. In these examples, at any rate, unconventional or conspicuous marker placement did not enhance the contributions of the scholia to the Iliadic text.
 
 ### The Sign of the Five:
 

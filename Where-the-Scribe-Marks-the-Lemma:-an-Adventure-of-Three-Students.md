@@ -98,10 +98,13 @@ Here, placement of the marker suggests that the marker is inscribed as an embedd
 
 ---
 
-The examples above illustrate a general and intuitive praxis for placing the scholion marker. Broad - and flexible! - conventions coincide with practicality for left-to-right reading, the compilation and "canonization" of scholia, and ease of identifying and reproducing visual formatting. Once we had a sense of the fluid conventional praxis, we were able to look for markers defying the tendencies we had found. We were comfortable enough to say that the conventions were both 1) broadly upheld and 2) intuitively practical. Marker placement was evidently not arbitrary nor without consequence for how the main text and scholia can be read. 
+The examples above illustrate a general and intuitive praxis for placing the scholion marker. Broad - and flexible! - conventions coincide with practicality for left-to-right reading, the compilation and "canonization" of scholia, and ease of identifying and reproducing visual formatting. We were comfortable enough to say that the conventions were both 1) broadly upheld and 2) intuitively practical. Marker placement was evidently not arbitrary nor without consequence for how the main text and scholia can be read. Once we had a sense of the fluid conventions, we were able to look for markers defying the tendencies we had found.
 
-We became curious as to whether a marker placed unconventionally could configure a more complex relationship between its signified scholion and the main text. We combed our range for conspicuous examples, and conjectured some ways that they might specify particular kinds of interest:
+Our main question: do markers with a counterintuitive position indicate something going on in the scribal process other than random diversion or constraining circumstance?
 
+What if marker position is not just intentionally specific within a line, but within a word?
+
+ We combed our range for conspicuous examples, and conjectured some ways that they might specify particular kinds of interest:
 
 * A marker placed over the optative morpheme `αι` in `νοστήσαιμεν` made us wonder if the position might signal the scholion's concern with the mood of the verb.
 
@@ -120,7 +123,7 @@ When we read the scholia for each of these examples, we didn't find anything con
 
 ### The Sign of the Five:
 
-Upon further investigation, the folio 127v. in the Upsilon and 132v. in the Venetus B we found a similar case as our ἀνὴρ πεπίθοιθ', namely `λὰξ ποδὶ`. Here, it is ambiguous where the marker ε' is placed. Is it placed over `λὰξ` or `ποδὶ`? The Upsilon puts the marker between the two words, while the Venetus B scribe chose to put the marker above the `ξ`.
+Upon further investigation, we found a similar case to  our ἀνὴρ πεπίθοιθ' with `λὰξ ποδὶ` (10.158 in our canonical text, Upsilon 1.1 127v, Venetus B 132v). Here, it is ambiguous whether the marker ε' is placed over `λὰξ` or `ποδὶ`. The Upsilon puts the marker between the two words, while the Venetus B scribe chose to put the marker above the `ξ`.
 
 ![Image](http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/deepzoom/hmt/e3bifolio/v1/E3_127v_128r.tif&RGN=0.3108,0.4376,0.04750,0.02508&wID=250&CVT=JPEG "Upsilon 1.1 127v, 10.158") ![Image](http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/deepzoom/hmt/vbbifolio/v1/vb_132v_133r.tif&RGN=0.2465,0.4493,0.04864,0.02710&wID=250&CVT=JPEG "Venetus B 132v, 10.158")
 
@@ -140,15 +143,15 @@ The context of the passage is Nestor trying to wake up Diomedes, who lies upon t
  
 *It is likely that because of the pains after a long day he [Diomedes] did not notice the one who speaks. Being made to stand up by the old man is pushy and annoying. And therefore he [Nestor] makes him [Diom.] stand **with his foot** while reproaching his carelessness.*
  
-Scholion ε' gives an explanation for why Diomedes did not respond to Nestor and why Nestor used his foot to urge Diomedes on. It is interesting to see that in the scholion only the word `λὰξ` is used to indicate ‘with the foot’. This could be a clue that the marker should be placed on `λὰξ` and not on `ποδὶ`. 
+Scholion ε' explains why Diomedes' slow response to Nestor and why Nestor uses his foot to urge Diomedes on. Interestingly, the scholion only uses the word `λὰξ` to indicate ‘with the foot’. This could be a clue that the marker should be placed on `λὰξ` and not on `ποδὶ`. 
 
-But this result/clue did not take away the ambiguity. Both `λὰξ` and `ποδὶ` mean the same thing. The words both indicate that the foot is used as the instrument to do a certain action. The only difference is that `λὰξ` is an adverb and `ποδὶ` a dativ of means.
+But this clue does not totally resolve the ambiguity - both `λὰξ` and `ποδὶ` indicate that the foot is being used to complete the action taking place. The only difference is that `λὰξ` is an adverb and `ποδὶ` a dativ of means.
 
-**Venetus A**
+**Turning to *Venetus A* **
 
-We decided to continue our investigation and we took a look at the Venetus A. This manuscript does not use scholion markers, but lemmas to connect scholia to the text. This alternative method might give us another perspective from which to judge our manuscripts. 
+We continued the investigation by examining scholiastic treatment of the same piece of text in Venetus A. This manuscript does not use scholion markers which index scholia to specific words numerically, but lemmas which locate the line in question. This alternative system might give us another perspective with which to judge our problematic lemmata. 
 
-There we found a scholion with the lemma `λὰξ ποδὶ κινήσας`. This discovery made us feel like we were on to something, but we tried to dampen our enthusiasm, because it was possible that the scholion did not refer to `λὰξ ποδὶ κινήσας`. Ιt was possible that the Venetus A scribe chose to cite the first words of the line to indicate to which line the scholion belongs instead of the words to which it belongs. It was necessary to read the scholion to figure out where to scholion refers to. 
+The lemma for this line is `λὰξ ποδὶ κινήσας`, but within the Venetus A, this is a tool for easy lookup, not necessarily reflecting anything about the content of the linked scholion. We read the scholion to see what was up.
 
 **[λὰξ ποδὶ κινήσας](http://www.homermultitext.org/ict2/index.html?urn=urn:cite2:hmt:vaimg.2017a:VA129RN_0301@0.5888,0.3382,0.2146,0.07220)**
 
@@ -156,9 +159,7 @@ There we found a scholion with the lemma `λὰξ ποδὶ κινήσας`. Thi
 
 *Because [the formula] is transposed from here into the Odyssey on the bed of Peisistratus sleeping near Menelaus, for what reason thus with his foot and not with his hand: since indeed now he reasonably in this manner wakes one sleeping on the floor.*
 
-The scholion is clearly about the phrase `λὰξ ποδὶ κινήσας`. It mentions that the formula is correctly used in the Iliad and is supposed to be there. But according to the scholion the same formula is also used in the Odyssey when Telemachus is waking up Peisistratus, the son of Nestor, who is lying on a bench. In this situation it is not very logical to wake up somebody who lies upon a bench with your foot. The foot has to be lifted to do that. 
-
-To make sure that the information in the scholion was correct we checked if the formula was in the Odyssey and found that it was. 
+The scholion is clearly *about* the phrase `λὰξ ποδὶ κινήσας`, explaining that the formula is being used correctly, and further describes the same formula in use in the Odyssey (15.45) when Telemachus is waking up Peisistratus, the son of Nestor, who is lying on a bench. In this situation, our scholion tells us, it is illogical to wake up someone lying on a bench with your foot, and the phrase *doesn't belong in the Iliad*. This sentiment reflects how the scholiasts were thinking about Homeric authenticity, and further that they were thinking about it in formulaic terms, much as we are in the Homer Multitext Project.
 
 **Odyssey 15.45**
 
@@ -166,7 +167,7 @@ To make sure that the information in the scholion was correct we checked if the 
  
 *After he had urged him on with his foot, he also told him this story:*
 
-Because the Venetus A refers to `λὰξ ποδὶ κινήσας` as a whole and because it is a formula it might even be better to consider not only `λὰξ` as the lemma of the fifth scholion on folio 217v., but the entire formula `λὰξ ποδὶ κινήσας`.
+This exposes the formula as a unit, with the Venetus A referring to `λὰξ ποδὶ κινήσας` as the intact lemma and comparing its exact repetition in the Odyssey. This finding suggests that we are correct to question selecting `λὰξ` alone as the lemma of the fifth scholion on folio 217v. Rather, even in our twin manuscripts, the entire formula `λὰξ ποδὶ κινήσας` might offer itself as the lemma.
 
 ![Image](http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/deepzoom/hmt/e3bifolio/v1/E3_127v_128r.tif&RGN=0.3100,0.4378,0.09574,0.02411&wID=250&CVT=JPEG "LEMMA Upsilon 1.1 127v, 10.158")![Image](http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/deepzoom/hmt/vbbifolio/v1/vb_132v_133r.tif&RGN=0.2465,0.4513,0.09451,0.02477&wID=250&CVT=JPEG "LEMMA Venetus B 132v, 10.158")
 
@@ -174,12 +175,8 @@ Because the Venetus A refers to `λὰξ ποδὶ κινήσας` as a whole an
 
 ### Our last thoughts
 
-Obviously, this research project is not exhaustive
-
-This investigation of where the scribe marks his lemmas made us feel like detectives. We felt like we were part of a Sherlock Holmes story. But we did not find resolute answers to our questions as Sherlock Holmes did and while most answers get resolved in a detective story our investigation led to more questions. 
+Obviously, this research project is not exhaustive, but we hope it contributes to future inquiries about the epistemic concerns at play when marking a lemma, *and* it gave us the chance to feel like detectives.
  
-What we can see is that there are certain tendencies, but no strict rules for where the scribe places his scholion markers. This means that we still do not know why a scribe places a scholion marker on a specific place when he does not follow the tendency. It is unclear if the scribe puts emphasis on a certain part of a word or why the scribe places a marker at the end of the word when there is a punctuation mark. This needs more investigation.
+What we can see is that there are certain tendencies, but no strict rules for where the scribe places scholion markers. Whether there is more to be said about those cases where marker position stands out is an object of further study. We believe, however, that we have strong support for the understanding that the markers in these manuscripts may ambiguity precisely, that is, pick out more than one word as the conceivable lemma for a scholion.
  
-What we also found is that a scribe sometimes does not want us to link a scholion marker to one specific word. It is necessary to read the context and the scholion itself to find out if the scholion is just about one word or might refer to a formula or a line. 
- 
-So, while indexing the scholion markers we should keep in mind the tendencies and peculiarity of the scribe and we should ask ourselves every time: where does the scribe mark his lemmas? 
+There is much more to explore where the scribe marks the lemma. 
